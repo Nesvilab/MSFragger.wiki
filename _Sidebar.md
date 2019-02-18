@@ -15,4 +15,4 @@
   * Running a Database Search
     * [Launching MSFragger](Launching-MSFragger)
   * Results
-   * [Interpreting the Output](Interpreting-Output)
+    * [Interpreting the Output](Interpreting-Output)
