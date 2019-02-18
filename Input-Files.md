@@ -1,3 +1,1 @@
-## Preparing Input Files
-
 Mass spectrometry data must first be converted to one of the supported MS/MS input formats of MGF, mzXML, or mzML.  A popular option for converting from vendor file inputs and between various input formats is Proteowizard (proteowizard.sourceforge.net).  MSFragger determines the appropriate data parser to use based on the file extension (.mgf for MGF, .mzXML for mzXML, and .mzML for mzML) and does not make inferences from file contents (i.e. naming a mzML file with the .mzXML extension will lead to unpredictable results or crashes).  Note that there is extremely limited support for MGF files so it is recommended that they first be converted to mzML prior to search.
