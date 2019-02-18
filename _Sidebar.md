@@ -9,3 +9,6 @@
     * [Search Tolerances](Search-Tolerances)
     * [In silico Digestion](Insilico-Digestion-Parameters)
     * [Variable Modifications](Variable-Mods-Parameters)    
+    * [Open Search](Open-Search-Parameters)  
+    * [Modeling and Output](Modeling-and-Output-Parameters)
+    * [Static Modifications](Static-Mods-Parameters)     
