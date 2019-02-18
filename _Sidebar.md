@@ -1,7 +1,7 @@
   * User documentation
     * [Introduction](Home)
     * [Requirements](Requirements)
-  * Running MSFragger
+  * Preparing MSFragger
     * [Preparing Input Files](Input-Files)
     * [First Steps](Initial-Configuration)
   * Setting the Parameters    
@@ -12,3 +12,7 @@
     * [Open Search](Open-Search-Parameters)  
     * [Modeling and Output](Modeling-and-Output-Parameters)
     * [Static Modifications](Static-Mods-Parameters)     
+  * Running a Database Search
+    * [Launching MSFragger](Launching-MSFragger)
+  * Results
+   * [Interpreting the Output](Interpreting-Output)
