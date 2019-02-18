@@ -7,8 +7,8 @@
 ### database_name
 * Path to the protein database file in FASTA format
 
-## Search Tolerances
 
+## Search Tolerances
 
 ### precursor_mass_tolerance
 * Precursor mass tolerance (window is +/- this value).
