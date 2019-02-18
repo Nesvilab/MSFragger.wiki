@@ -1,1 +1,2 @@
-* foobar
+  * User documentation
+    * [Introduction](Home)
