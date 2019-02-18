@@ -8,3 +8,13 @@ situations).  Specifying common modifications may boost memory requirements to
 to avoid fragmented searches.  Limiting the range of peptide lengths can reduce the search space and reduce memory consumption in such cases. While fragment index fragmentation is undesirable, it may be unavoidable in certain instances.  
 
 We recommend at least 8GB of memory for workflows involving standard tryptic digestions.
+
+## Software
+
+### Operating System requirements
+
+MSFragger has been tested on Mac OS X, Windows 7, and a number of Linux distributions.  Note that a 64-bit operating system is required to access more than 4GB of memory.
+
+### Java requirements
+
+MSFragger is written using Java 1.8 and requires the Java 8 Runtime Environment.  We recommend the Oracle Java 8 Runtime (download and installation instructions are available at www.java.com).
