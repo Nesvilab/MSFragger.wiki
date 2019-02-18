@@ -1,0 +1,9 @@
+The processor requirements of MSFragger depends on the complexity of your search (and your patience to wait for search results).  For an open search (500Da precursor mass window) using a tryptic digest of the human proteome, a single processor core can search roughly 40,000 MS/MS spectra in under an hour.  MSFragger scales well with the number of processor cores and runtimes of under 2 minutes per file have been achieved using a 28-core workstation.  A desktop workstation with a quad core processor is sufficient for most simple workflows.
+
+MSFragger requires substantial amounts of memory due to its in-memory fragment index.  While MSFragger can operate with less memory than needed to store the fragment index, it will cause index fragmentation where it breaks the search into multiple passes, searching each input file against a small segment of the index at a time (which greatly increases the runtime).  For the human Uniprot protein database with reversed decoys, approximately 3700 MB of memory is needed to prevent index fragmentation.  The actual size of the fragment index is substantially lower (MSFragger uses a very
+conservative estimate of the available free memory to avoid out of memory
+situations).  Specifying common modifications may boost memory requirements to 
+6 GB.  Semi-tryptic, non-enzymatic, and phospho searches may take tens of gigabytes
+to avoid fragmented searches.  Limiting the range of peptide lengths can reduce the search space and reduce memory consumption in such cases. While fragment index fragmentation is undesirable, it may be unavoidable in certain instances.  
+
+We recommend at least 8GB of memory for workflows involving standard tryptic digestions.
