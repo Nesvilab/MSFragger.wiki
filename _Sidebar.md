@@ -1,3 +1,5 @@
   * User documentation
     * [Introduction](Home)
     * [Requirements](Requirements)
+  * Running MSFragger
+    * [Preparing Input Files](Input-Files)
