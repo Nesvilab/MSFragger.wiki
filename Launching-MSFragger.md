@@ -18,7 +18,7 @@ The first time running MSFragger on a new protein database or set of search para
 
 The process begins with filtering and in-silico digestion subject to the digestion parameters.
 
-images/image01.png
+[[images/image01.png]]
 
 Followed by peptide sorting and de-duplication. The non-redundant set of peptides are then evaluated to generate the set of variably modified peptides (based on the specified variable modifications) which are then sorted by mass and stored.
 
