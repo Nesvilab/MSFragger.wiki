@@ -1,6 +1,7 @@
 ### search_enzyme_name
 * Name of enzyme to be written to the pepXML file.
 * Default: Trypsin
+* For Nonspecific searches, please use `nonspecific` as the enzyme name.
 
 ### search_enzyme_cutafter
 * Residues after which the enzyme cuts (specified as a string of amino acids)
