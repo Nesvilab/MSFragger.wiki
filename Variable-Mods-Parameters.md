@@ -4,7 +4,6 @@
 
 ### variable_mod_01 .. 07
 * Sets variable modifications. (variable_mod_01 to variable_mod_07).  Space separated values with 1st value being the modification mass and the second being the residues (specified consecutively as a string) it modifies.
-
 ```
 * is used to represent any amino acid
 ^ is used to represent a terminus
@@ -13,15 +12,16 @@
 n is a modifier for peptide N-terminal
 c is a modifier for peptide C-terminal
 ```
-
 * Syntax Examples:
 ```
 15.9949 M (for oxidation on methionine)
 79.66331 STY (for phosphorylation)
 -17.0265 nQnC (for pyro-Glu or loss of ammonia at peptide N-terminal)
+n^ (put the modification on the peptide N-terminus itself)
+n* (put it on any amino acid that is located at peptide N-terminus (vs. e.g. -17 nQ that puts it on N-terminal Q only). There may not be a difference in the results but there is a big difference in the number of peptide candidates generated for scoring.)
 ```
+* Default:
 ```
-Example (M oxidation and N-terminal acetylation):
 variable_mod_01 = 15.9949 M
 variable_mod_02 = 42.0106 [^
 ```
