@@ -24,10 +24,10 @@ c is a modifier for peptide C-terminal
 Example (M oxidation and N-terminal acetylation):
 variable_mod_01 = 15.9949 M
 variable_mod_02 = 42.0106 [^
-allow_multiple_variable_mods_on_residue
-Allow each amino acid to be modified by multiple variable modifications (0 or 1)
 ```
 
+### allow_multiple_variable_mods_on_residue
+* Allow each amino acid to be modified by multiple variable modifications (0 or 1)
 * Default: 1
 
 ### max_variable_mods_per_mod
