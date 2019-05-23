@@ -11,7 +11,7 @@
     * [Variable Modifications](Variable-Mods-Parameters)
     * [Spectral Processing](Spectral-Processing)
     * [Open Search](Open-Search-Parameters)  
-    * [Modeling and Output](Modeling-and-Output-Parameters)
+    * [Modeling And Output](Modeling-And-Output-Parameters)
     * [Static Modifications](Static-Mods-Parameters)     
   * Running a Database Search
     * [Launching MSFragger](Launching-MSFragger)
