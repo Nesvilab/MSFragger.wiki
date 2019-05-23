@@ -1,6 +1,6 @@
 ### clip_nTerm_M
 * Specifies the trimming of a protein N-terminal methionine as a variable modification (0 or 1)
-* Default: 0
+* Default: 1
 
 ### variable_mod_01 .. 07
 * Sets variable modifications. (variable_mod_01 to variable_mod_07).  Space separated values with 1st value being the modification mass and the second being the residues (specified consecutively as a string) it modifies.
@@ -32,7 +32,7 @@ variable_mod_02 = 42.0106 [^
 
 ### max_variable_mods_per_mod
 * Maximum number of residues that can be occupied by each variable modification (maximum of 5).
-* Default: 2
+* Default: 3
 
 ### max_variable_mods_combinations
 * Maximum allowed number of modified variably modified peptides from each peptide sequence, (maximum of 65534).  If a greater number than the maximum is generated, only the unmodified peptide is considered.
