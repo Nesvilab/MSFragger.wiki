@@ -9,15 +9,15 @@
 
 ### search_enzyme_butnotafter
 * Residues that the enzyme will not cut before (misnomer: should really be called butnotbefore)
-* Default: P
+* Default: `<blank>`
 
 ### num_enzyme_termini
-* Number of enzyme termini (0, 1, or 2 for non-enzymatic, semi-enzymatic, fully-enzymatic)
+* Number of enzyme termini (0 for non-enzymatic, 1 for semi-enzymatic, and 2 for fully-enzymatic)
 * Default: 2
 
 ### allowed_missed_cleavage
 * Allowed number of missed cleavages
-* Default: 2
+* Default: 1
 
 ### digest_min_length
 * Minimum length of peptides to be generated during in-silico digestion
@@ -25,7 +25,7 @@
 
 ### digest_max_length
 * Maximum length of peptides to be generated during in-silico digestion
-* Default: 64
+* Default: 50
 
 ### digest_mass_range
 * Mass range of peptides to be generated during in-silico digestion in Daltons (specified as a space separated range)
