@@ -57,3 +57,11 @@
 ### fragment_ion_series
 * Ion series used in search. Can be the combinations of `a`, `b`, `c`, `x`, `y`, `z`.
 * Default: b,y
+
+### precursor_charge
+* Assume range of potential precursor charge states. Only relevant when override_charge is set to 1. Specified as space separated range of integers.
+* Default: 1 4
+
+### override_charge
+* Ignores precursor charge and uses charge state specified in precursor_charge range (0 or 1).
+* Default: 0
