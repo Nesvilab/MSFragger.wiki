@@ -8,7 +8,7 @@
 
 ### zero_bin_mult_expect
 * Multiplies expect value of PSMs in the zero-bin during results ordering (set to less than 1 for boosting).
-* Default: 1.0
+* Default: 1.00
 
 ### add_topN_complementary
 * Inserts complementary ions corresponding to the top N most intense fragments in each experimental spectra.  Useful for recovery of modified peptides near C-terminal in open search.  Should be set to 0 (disabled) otherwise.
