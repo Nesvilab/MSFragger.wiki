@@ -65,3 +65,7 @@
 ### override_charge
 * Ignores precursor charge and uses charge state specified in precursor_charge range (0 or 1).
 * Default: 0
+
+### max_fragment_charge
+* Maximum charge state for theoretical fragments to match (1-4).
+* Default: 2
