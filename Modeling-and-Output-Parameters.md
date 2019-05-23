@@ -14,6 +14,14 @@
 * Minimum number of matched peaks for PSM to be reported.  We recommend a minimum of 4 for narrow window searching and 6 for open searches.
 * Default: 4
 
+### minimum_ratio
+* Filters out all peaks in experimental spectrum less intense than this multiple of the base peak intensity.
+* Default: 0.01
+
+### clear_mz_range
+* Removes peaks in this m/z range prior to matching. Useful for iTRAQ/TMT experiments (i.e. 0.0 150.0).
+* Default: 0.0 0.0
+
 ### output_file_extension
 * File extension of output files
 * Default: pepXML
