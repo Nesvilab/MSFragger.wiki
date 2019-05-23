@@ -42,6 +42,10 @@
 * Creates multiple precursor tolerance windows with specified mass offsets.  These values are multiplexed with the isotope error option. For example, mass_offsets = 0/79.966 can be used as a restricted ‘open’ search that looks for unmodified and phosphorylated peptides.  Setting isotope_error to 0/1/2 in combination with this example will create search windows around (0,1,2,79.966, 80.966, 81.966).
 * Default: 0
 
+### precursor_mass_mode
+* One of isolated/selected/recalculated. Isolated uses the isolation m/z, selected uses the selected m/z, while recalculated uses a recalculated m/z from .ma files within the same directory. If the desired m/z type is not present for a scan, it will default to whatever m/z is available.
+* Default: selected
+
 ### localize_delta_mass
 * Generate and use mass difference fragment index in addition to the regular fragment index for search.  This allows shifted fragment ions - fragment ions with mass increased by the calculated mass difference, to be included in scoring.
 * Default: 0
