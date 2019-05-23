@@ -1,3 +1,11 @@
+### minimum_peaks
+* Minimum number of peaks in experimental spectrum for matching.
+* Default: 15
+
+### use_topN_peaks
+* Pre-process experimental spectrum to only use top N peaks.
+* Default: 150
+
 ### min_fragments_modelling
 * Minimum number of matched peaks in PSM for inclusion in statistical modeling
 * Default: 2
