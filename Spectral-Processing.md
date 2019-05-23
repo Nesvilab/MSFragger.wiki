@@ -11,5 +11,5 @@
 * Default: 0.01
 
 ### clear_mz_range
-* Removes peaks in this m/z range prior to matching. Useful for iTRAQ/TMT experiments (i.e. 0.0 150.0).
+* Removes peaks in this m/z range prior to matching. Useful for iTRAQ/TMT experiments (i.e., 0.0 150.0).
 * Default: 0.0 0.0
