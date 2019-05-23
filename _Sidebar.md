@@ -6,7 +6,7 @@
     * [First Steps](Initial-Configuration)
   * Setting the Parameters    
     * [General Parameters](General-Parameters)
-    * [Search Tolerances](Search-Tolerances)
+    * [Search Parameters](Search-Parameters)
     * [In silico Digestion](Insilico-Digestion-Parameters)
     * [Variable Modifications](Variable-Mods-Parameters)    
     * [Open Search](Open-Search-Parameters)  
