@@ -1,6 +1,6 @@
 ### min_fragments_modelling
 * Minimum number of matched peaks in PSM for inclusion in statistical modeling
-* Default: 3
+* Default: 2
 
 ### min_matched_fragments
 * Minimum number of matched peaks for PSM to be reported.  We recommend a minimum of 4 for narrow window searching and 6 for open searches.
@@ -8,7 +8,7 @@
 
 ### output_file_extension
 * File extension of output files
-* Default: pep.xml
+* Default: pepXML
 
 ### output_format
 * File format of output files (pepXML or tsv)
