@@ -7,7 +7,7 @@
   * Setting the Parameters    
     * [General Parameters](General-Parameters)
     * [Search Parameters](Search-Parameters)
-    * [In silico Digestion](Insilico-Digestion-Parameters)
+    * [In Silico Digestion](In-Silico-Digestion-Parameters)
     * [Variable Modifications](Variable-Mods-Parameters)
     * [Spectral Processing](Spectral-Processing)
     * [Open Search](Open-Search-Parameters)  
