@@ -55,7 +55,7 @@
 * Default: (-1.5, 3.5)
 
 ### fragment_ion_series
-* Ion series used in search. Can be the combinations of a, b, c, x, y, z.
+* Ion series used in search. Can be the combinations of a, b, c, x, y, or z.
 * Default: b,y
 
 ### precursor_charge
