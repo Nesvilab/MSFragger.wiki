@@ -51,7 +51,7 @@
 * Default: 0
 
 ### delta_mass_exclude_ranges
-* Exclude mass range for shifted ions searching to remove double counting of fragments in chimeric spectra and instances of monoisotopic error.
+* Exclude mass range for searching with delta mass to remove double counting of fragments in chimeric spectra and instances of monoisotopic error.
 * Default: (-1.5, 3.5)
 
 ### fragment_ion_series
