@@ -2,7 +2,7 @@ For pepXML outputs, these can be used for downstream processing using PeptidePro
 
 The output fields of the TSV file produced by MSFragger are listed below:
 
-* ScanID
+* Scan Number
 * Precursor neutral mass (Da)
 * Retention time (minutes)
 * Precursor charge
@@ -19,6 +19,11 @@ The output fields of the TSV file produced by MSFragger are listed below:
 * Number of missed cleavages
 * Variable modifications detected (starts with M, separated by |, formatted as position,mass)
 * Hyperscore
-* Next score
-* Intercept of expectation model (expectation in log space)
-* Slope of expectation model (expectation in log space)
+* Second best hyperscore
+* Expectation
+* Sequences with localized modification. Low-case amino acids indicate the possible locations of delta mass.
+* Hyperscore from the ion matching without delta mass.
+* The best hyperscore from the ion matching with delta mass.
+* The second best hyperscore from the ion matching with delta mass.
+* The difference between the best and the second best hyperscore from the ion matching with delta mass.
+* Alternative protein accessions.
