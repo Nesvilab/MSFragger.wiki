@@ -12,7 +12,7 @@
 
 ### precursor_true_tolerance
 * True precursor mass tolerance (window is +/- this value). Used for tie breaker of results (in spectral ambiguous cases), zero bin boosting in open searches (0 disables these features), and mass calibration. This option is STRONGLY recommended for open searches.
-* Default: 50
+* Default: 20
 
 ### precursor_true_units
 * True precursor mass tolerance units (0 for Da, 1 for ppm)
