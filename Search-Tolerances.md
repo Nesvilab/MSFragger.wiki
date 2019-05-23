@@ -1,23 +1,18 @@
-### precursor_mass_tolerance
-* Precursor mass tolerance (window is +/- this value).
-* Default: 20
+### precursor_mass_lower
+* Lower bound of the precursor mass window.
+* Default: -20
 
 ### precursor_mass_upper
-* Overrides the upper bound of the window set by precursor_mass_tolerance.  
-* Example: 500 (for an asymmetric window of -200 to 500)
-
-### precursor_mass_lower
-* Overrides the lower bound of the window set by precursor_mass_tolerance.  
-* Example: -200 (for an asymmetric window of -200 to 500)
-
+* Upper bound of the precursor mass window.
+* Default: 20
 
 ### precursor_mass_units
 * Precursor mass tolerance units (0 for Da, 1 for ppm)
 * Default: 1
 
 ### precursor_true_tolerance
-* True precursor mass tolerance (window is +/- this value). Used for tie breaker of results (in spectral ambiguous cases) and zero bin boosting in open searches (0 disables these features). This option is STRONGLY recommended for open searches.
-* Default: 0
+* True precursor mass tolerance (window is +/- this value). Used for tie breaker of results (in spectral ambiguous cases), zero bin boosting in open searches (0 disables these features), and mass calibration. This option is STRONGLY recommended for open searches.
+* Default: 20
 
 ### precursor_true_units
 * True precursor mass tolerance units (0 for Da, 1 for ppm)
@@ -31,6 +26,14 @@
 * Fragment mass tolerance units (0 for Da, 1 for ppm)
 * Default: 1
 
+### calibrate_mass
+* Perform mass calibration (0 for OFF, 1 for ON, 2 for ON and find optimal parameters)
+* Default: 2
+
+### decoy_prefix
+* Prefix added to the decoy protein ID.
+* Default: <blank>
+
 ### isotope_error
 * Isotope correction for MS/MS events triggered on isotopic peaks.  Should be set to 0 (disabled) for open search or 0/1/2 for correction of narrow window searches.  Shifts the precursor mass window to multiples of this value multiplied by the mass of C13-C12.
 * Default: 0
@@ -39,10 +42,10 @@
 * Creates multiple precursor tolerance windows with specified mass offsets.  These values are multiplexed with the isotope error option. For example, mass_offsets = 0/79.966 can be used as a restricted ‘open’ search that looks for unmodified and phosphorylated peptides.  Setting isotope_error to 0/1/2 in combination with this example will create search windows around (0,1,2,79.966, 80.966, 81.966).
 * Default: 0
 
-### shifted_ions
+### localize_delta_mass
 * Generate and use mass difference fragment index in addition to the regular fragment index for search.  This allows shifted fragment ions - fragment ions with mass increased by the calculated mass difference, to be included in scoring.
 * Default: 0
 
-### shifted_ions_exclude_ranges
+### delta_mass_exclude_ranges
 * Exclude mass range for shifted ions searching to remove double counting of fragments in chimeric spectra and instances of monoisotopic error.
 * Default: (-1.5, 3.5)
