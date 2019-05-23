@@ -32,7 +32,7 @@
 
 ### decoy_prefix
 * Prefix added to the decoy protein ID.
-* Default: <blank>
+* Default: `<blank>`
 
 ### isotope_error
 * Isotope correction for MS/MS events triggered on isotopic peaks.  Should be set to 0 (disabled) for open search or 0/1/2 for correction of narrow window searches.  Shifts the precursor mass window to multiples of this value multiplied by the mass of C13-C12.
