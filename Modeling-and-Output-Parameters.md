@@ -21,3 +21,8 @@
 ### output_max_expect
 * Suppresses reporting of PSM if top hit has expectation greater than this threshold
 * Default: 50.0
+
+### report_alternative_proteins
+* Report alternative proteins for peptides that are found in multiple proteins (0 for no, 1 for yes).
+* Default: 0
+
