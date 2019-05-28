@@ -2,28 +2,28 @@ For pepXML outputs, these can be used for downstream processing using PeptidePro
 
 The output fields of the TSV file (if enabled) produced by MSFragger are listed below:
 
-* Scan Number
-* Precursor neutral mass (Da)
-* Retention time (minutes)
-* Precursor charge
-* Hit rank
-* Peptide Sequence
-* Upstream Amino Acid
-* Downstream Amino Acid
-* Protein
-* Matched fragment ions
-* Total possible number of matched theoretical fragment ions
-* Neutral mass of peptide (including any variable modifications) (Da)
-* Mass difference
-* Number of tryptic termini
-* Number of missed cleavages
-* Variable modifications detected (starts with M, separated by |, formatted as position,mass)
-* Hyperscore
-* Second best hyperscore
-* Expectation
-* Sequences with localized modification. Low-case amino acids indicate the possible locations of delta mass.
-* Hyperscore from the ion matching without delta mass.
-* The best hyperscore from the ion matching with delta mass.
-* The second best hyperscore from the ion matching with delta mass.
-* The difference between the best and the second best hyperscore from the ion matching with delta mass.
-* Alternative protein accessions.
+1. Scan Number
+2. Precursor neutral mass (Da)
+3. Retention time (minutes)
+4. Precursor charge
+5. Hit rank
+6. Peptide Sequence
+7. Upstream Amino Acid
+8. Downstream Amino Acid
+9. Protein
+10. Matched fragment ions
+11. Total possible number of matched theoretical fragment ions
+12. Neutral mass of peptide (including any variable modifications) (Da)
+13. Mass difference
+14. Number of tryptic termini
+15. Number of missed cleavages
+16. Variable modifications detected
+17. Hyperscore
+18. Second best hyperscore
+19. Expectation
+20. Sequences with localized modification. Low-case amino acids indicate the possible locations of delta mass.
+21. Hyperscore from the ion matching without delta mass.
+22. The best hyperscore from the ion matching with delta mass.
+23. The second best hyperscore from the ion matching with delta mass.
+24. The difference between the best and the second best hyperscore from the ion matching with delta mass.
+25. Alternative protein accessions.
