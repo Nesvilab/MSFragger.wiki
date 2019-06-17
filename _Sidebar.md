@@ -14,4 +14,4 @@
     * [Modeling And Output](Setting-the-Parameters#Modeling-And-Output)
     * [Static Modifications](Setting-the-Parameters#Static-Modifications)
   * [Launching MSFragger](Launching-MSFragger)
-  * [Interpreting the Output](Interpreting-Output)
+  * [Interpreting the Output](Interpreting-MSFragger-Output)
