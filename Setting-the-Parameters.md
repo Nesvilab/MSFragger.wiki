@@ -70,7 +70,7 @@
 * Default: b,y
 
 ### precursor_charge
-* Assume range of potential precursor charge states. Only relevant when override_charge is set to 1. Specified as space separated range of integers.
+* Only relevant when override_charge is set to 1, the range of potential precursor charge states to use when overriding. Specified as space-separated range of integers. 
 * Default: 1 4
 
 ### override_charge
