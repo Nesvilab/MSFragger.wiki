@@ -70,7 +70,8 @@
 * Default: b,y
 
 ### precursor_charge
-* Only relevant when override_charge is set to 1, the range of potential precursor charge states to use when overriding. Specified as space-separated range of integers. 
+* When override_charge is set to 0, using the original precursor charge when there is one in the spectral file or trying the charge states in the specified range when there is no precursor charge in the spectral file.
+* When override_charge is set to 1, always trying the charge states in the specified range. 
 * Default: 1 4
 
 ### override_charge
