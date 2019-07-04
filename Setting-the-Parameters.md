@@ -180,6 +180,10 @@ variable_mod_02 = 42.0106 [^
 * Default: 0.0 0.0
 
 
+### excluded_scan_list_file
+* Takes the path of a text file containing scan names. MSFragger would skip those scans if the path is not empty. __Comment or delete__ this parameter's name and its value if you don't want to use it.
+* Default: _This parameter is commented in fragger.params file_.
+
 
 ## Open Search
 
