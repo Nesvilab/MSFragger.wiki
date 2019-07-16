@@ -4,6 +4,9 @@ Welcome to the MSFragger wiki!
 MSFragger is an ultrafast database search tool for peptide identifications in mass spectrometry-based proteomics. It differs from conventional search engines by computing similarity scores in a fragment-centric fashion using a theoretical fragment index of candidate peptides. The speed of MSFragger makes it particularly suitable for ‘open’ database searches, where the precursor mass tolerance is set to hundreds of Daltons, for the identification of modified peptides. MSFragger is implemented in the cross-platform Java programming language and is compatible with standard proteomics file formats such as MGF/mzXML/mzML/pepXML.
 
 # Requirements
+
+We do not recommend performing open searches on MS/MS spectra acquired in ion trap mass analyzers.
+
 ## Hardware 
 The processor requirements of MSFragger depends on the complexity of your search (and your patience to wait for search results).  For an open search (500Da precursor mass window) using a tryptic digest of the human proteome, a single processor core can search roughly 40,000 MS/MS spectra in under an hour.  MSFragger scales well with the number of processor cores and runtimes of under 2 minutes per file have been achieved using a 28-core workstation.  A desktop workstation with a quad core processor is sufficient for most simple workflows.
 
