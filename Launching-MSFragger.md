@@ -24,7 +24,7 @@ java -jar <path to msfragger.jar file>
 
 **Linux users:**
 
-A [FragPipe](https://fragpipe.nesvilab.org/)-equivalent shell script can be found [here](tutorial_linux.md).
+A [FragPipe](https://fragpipe.nesvilab.org/)-equivalent shell script can be found [here](https://msfragger.nesvilab.org/tutorial_linux.html).
 
 
 ### Performance notes
