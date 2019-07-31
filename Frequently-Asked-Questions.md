@@ -1,0 +1,18 @@
+
+*Q:* __What are the hardware requirements for MSFragger?__
+
+*A:* This depends on the complexity of the search. In general, we recommend at least 32 GB of memory (RAM). Additional variable modifications, semi-enzymatic, and non-enzymatic/non-specific searches will require additional memory and processing cores to maintain very short search times. (We do not recommend performing an open search with non-specific cleavage rules.) Performance scales well with the number of processors.<br><br>
+
+*Q:* __How can I convert raw MS/MS files to mzML for MSFragger searches?__
+
+*A:* We recommend using the msconvert tool from ProteoWizard. A tutorial can be found [here](https://msfragger.nesvilab.org/tutorial_convert.html).<br><br>
+
+
+*Q:* __I got a memory error when I tried to run MSFragger. What can I do?__
+
+*A:* If you’re using MSFragger in the command line, make sure to specify the appropriate amount of memory given your hardware configuration (e.g. `-Xmx32G` to use 32 GB). The database splitting option (available in FragPipe and through the command line) can be used to reduce the size of the in-memory fragment ion index that MSFragger generates. If you still run out of memory, you can reduce the size of the fragment ion index a few ways, 1) use only reviewed sequences in your fasta database, 2) decrease digest_max_length, 3) remove some variable modifications, 4) try a fully-enzymatic search.<br><br>
+
+
+*Q:* __Can low resolution (e.g. ion trap) MS/MS data be used in MSFragger?__
+
+*A:* Low resolution MS/MS spectra are suitable for closed searches, but we recommend open searches only be performed on high mass accuracy MS/MS spectra (e.g acquired in an Orbitrap or high-res TOF).
