@@ -3,11 +3,11 @@ Welcome to the MSFragger Wiki!
 
 MSFragger is an ultrafast database search tool for peptide identification in mass spectrometry-based proteomics. MSFragger has demonstrated excellent performance across a wide range of datasets and applications. The speed of MSFragger makes it particularly suitable for the analysis of large datasets (including timsTOF data), for enzyme unconstrained searches, and for ‘open’ database searches (with the precursor mass tolerance set to hundreds of Daltons) for identification of modified peptides.
 
-MSFragger can be used in three different ways:
+MSFragger can be used three different ways:
 
-1. Through [FragPipe](https://fragpipe.nesvilab.org)
-3. As a standalone Java executable (JAR) file
-4. Through [ProteomeDiscoverer](https://www.nesvilab.org/PD-Nodes/)
+1. With [FragPipe](https://fragpipe.nesvilab.org)
+2. Through [ProteomeDiscoverer](https://www.nesvilab.org/PD-Nodes/)
+3. As a standalone Java executable (JAR) file in the command line, or through [philosopher](https://github.com/Nesvilab/philosopher/wiki/Processing-Filtering-and-Analyzing-Open-Search-Results-Using-Philosopher).
 
 In each case, you will need the latest MSFragger JAR file.
 
