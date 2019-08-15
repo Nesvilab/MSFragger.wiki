@@ -85,8 +85,8 @@
 ## In Silico Digestion
 
 ### search_enzyme_name
-* Name of enzyme to be written to the pepXML file.
-* Default: Trypsin
+* Name of enzyme to be written to the pepXML file. A complete list of enzymes can be found at the bottom of [this](https://github.com/Nesvilab/philosopher/wiki/PeptideProphet) page. Note that the enzyme name must exactly match for downstream processing to run properly. 
+* Default: trypsin
 * For Nonspecific searches, please use `nonspecific` as the enzyme name.
 
 ### search_enzyme_cutafter
