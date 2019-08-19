@@ -5,7 +5,7 @@
 * Default: 0
 
 ### database_name
-* Path to the protein database file in FASTA format.
+* Path to the protein database file in FASTA format. The database must contain decoy sequences.
 
 ## Search Parameters
 
