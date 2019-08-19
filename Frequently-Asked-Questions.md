@@ -1,7 +1,7 @@
 
 *Q:* __What are the hardware requirements for MSFragger?__
 
-*A:* This depends on the complexity of the search. In general, we recommend at least 32 GB of memory (RAM). Additional variable modifications, semi-enzymatic, and non-enzymatic/non-specific searches will require additional memory and processing cores to maintain very short search times. (We do not recommend performing an open search with non-specific cleavage rules.) Performance scales well with the number of processors.<br><br>
+*A:* This depends on the complexity of the search. In general, we recommend at least 8-16 GB, but complex closed searches and open searches will require more. Additional variable modifications, semi-enzymatic, and non-enzymatic/non-specific searches will require additional memory and processing cores to maintain very short search times. (We do not recommend performing an open search with non-specific cleavage rules.) Performance scales well with the number of processors.<br><br>
 
 
 *Q:* __Does MSFragger require decoys in the FASTA sequence database?__
