@@ -29,15 +29,6 @@ A [FragPipe](https://fragpipe.nesvilab.org/)-equivalent shell script can be foun
 
 ### Performance notes
 
-**Database splitting**
-
-When searching very large sequence databases, performing nonspecific searches, and/or specifying many variable modifications, it may be necessary to use the database splitting option in FragPipe. This option requires Python installation. If running using command-line, download a [Python script](https://raw.githubusercontent.com/Nesvilab/FragPipe/develop/MSFragger-GUI/tools/msfragger_pep_split.py) and run MSFragger using the following command:
-```
-python3 <path to msfragger_pep_split.py file> <num> "java -Xmx20g -jar" <path to msfragger.jar file> <path to fragger.params file> <path to mzML/mzXML/MGF files>
-```
-Replacing `<num>` with the number (e.g. 4) of slices for database splitting, and also changing the maxium allowed memory as described above.
-
-
 **Batch processing**
 
 MSFragger allows multiple MS/MS input files to be processed in a batch.  Passing multiple files to MSFragger at once allows MSFragger to reuse the fragment index for subsequent MS/MS run.  This is particularly important for narrow window searches which may only take fractions of a second.
