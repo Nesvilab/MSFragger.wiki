@@ -9,7 +9,7 @@ MSFragger can be used three different ways:
 2. Through [ProteomeDiscoverer](https://www.nesvilab.org/PD-Nodes/)
 3. As a standalone Java executable (JAR) file in the command line, or through [philosopher](https://github.com/Nesvilab/philosopher/wiki/Processing-Filtering-and-Analyzing-Open-Search-Results-Using-Philosopher).
 
-In each case, you will need the latest MSFragger JAR file. Example parameter files (for closed and open searches) can be found [here](https://github.com/Nesvilab/MSFragger/releases/latest).
+In each case, you will need the latest MSFragger JAR file. Example parameter files (for closed, open, and non-specific searches) can be found [here](https://github.com/Nesvilab/MSFragger/tree/master/parameter_files).
 
 MSFragger is implemented in the cross-platform Java programming language, and is compatible with standard open file formats for mass spectrometry data (mzXML/mzML). The standalone JAR file and the ProteomeDiscoverer node now support reading Thermo RAW files directly. MSFragger writes output in either tabular or pepXML formats, making it fully compatible with downstream data analysis pipelines such as Trans-Proteomic Pipeline and [Philosopher](https://nesvilab.github.io/philosopher/).
 
