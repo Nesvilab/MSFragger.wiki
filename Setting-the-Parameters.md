@@ -85,17 +85,17 @@
 ## In Silico Digestion
 
 ### search_enzyme_name
-* Name of enzyme to be written to the pepXML file. A complete list of enzymes can be found at the bottom of [this](https://github.com/Nesvilab/philosopher/wiki/PeptideProphet) page. Note that the enzyme name must exactly match for downstream processing to run properly. 
+* Name of enzyme to be written to the pepXML file. A complete list of enzymes can be found at the bottom of [this](https://github.com/Nesvilab/philosopher/wiki/PeptideProphet) page. Note that the enzyme name (and cleavage rules) must exactly match for downstream processing to run properly. 
 * Default: trypsin
 * For Nonspecific searches, please use `nonspecific` as the enzyme name.
 
 ### search_enzyme_cutafter
-* Residues after which the enzyme cuts (specified as a string of amino acids).
+* Residues after which the enzyme cuts (specified as a string of amino acids). Must correspond to the `search_enzyme_name` (see a list of supported enzymes at the bottom of [this page](https://github.com/Nesvilab/philosopher/wiki/PeptideProphet)).
 * Default: KR
 
 ### search_enzyme_butnotafter
-* Residues that the enzyme will not cut before (misnomer: should really be called butnotbefore).
-* Default: `<blank>`
+* Residues that the enzyme will not cut before (misnomer: should really be called butnotbefore). Must correspond to the `search_enzyme_name` (see a list of supported enzymes at the bottom of [this page](https://github.com/Nesvilab/philosopher/wiki/PeptideProphet)).
+* Default: `P`
 
 ### num_enzyme_termini
 * Number of enzyme termini (0 for non-enzymatic, 1 for semi-enzymatic, and 2 for fully-enzymatic).
