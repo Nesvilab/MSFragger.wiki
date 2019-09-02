@@ -185,6 +185,21 @@ variable_mod_02 = 42.0106 [^
 * Default: _This parameter is commented in fragger.params file_.
 
 
+### remove_precursor_peak
+* Remove precursor peaks from tandem mass spectra. 0 = not remove; 1 = remove the peak with the precursor charge; 2 = remove the peaks with all charge states.
+* Default: 0
+
+
+### remove_precursor_range
+* m/z range in removing precursor peaks. Unit: Da.
+* Default: -1.5,1.5
+
+
+### intensity_transform
+* If need to transform peak intensities with sqrt root. 0 = not transform; 1 = transform using sqrt root.
+* Default: 0
+
+
 ## Open Search
 
 ### track_zero_topN
