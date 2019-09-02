@@ -4,22 +4,22 @@
 
 Ensure that you have placed MSFragger.jar in your working directory and have modified the parameter file to reference your protein database.
 
-Determine the amount of system memory available that you would like to make available to MSFragger. This will be specified by the Java maximum heap size parameter `-Xmx (e.g. -Xmx3700M for 3700 MB or -Xmx20G for 20 GB)`.  
+Since 2.0, MSFragger supports reading both Thermo `RAW` file and Bruker `.d` folder directly. Download the `zip` file from [https://msfragger.arsci.com/upgrader/](https://msfragger.arsci.com/upgrader/) and put the `ext` folder in the same folder as the JAR file.
 
-MSFragger takes the first argument as the input parameters file, followed by a list of one or more MS/MS data files:
+Determine the amount of system memory available that you would like to make available to MSFragger. This will be specified by the Java maximum heap size parameter `-Xmx (e.g. -Xmx3700m for 3700 MB or -Xmx32g for 32 GB)`.  
 
-```
-java -Xmx20g -jar <path to msfragger.jar file> <path to fragger.params file> <path to mzML/.raw files>
-```
+To perform a search either use a parameter file:
+- `java -Xmx32g -jar MSFragger.jar <parameter file> <list of mzML/mzXML files>`. Can get three parameter file templates by running `java -jar MSFragger.jar --config`.
 
-The -Xmx flag is very important to ensure that MSFragger has access to sufficient memory to perform the search efficiently. We recommend that you allocate a minimum of 8G for standard tryptic digestions.
+Or specify options on the command line:
+- `java -Xmx32g -jar MSFragger.jar <options> <list of mzML/mzXML files>`
 
-`-Xmx20g` specifies the maximum memory assigned to the Java virtual machine. In this example, the maximum value is 20 GB. This should be changed to suit your computer configuration.
+The -Xmx flag is very important to ensure that MSFragger has access to sufficient memory to perform the search efficiently. We recommend that you allocate a minimum of 8 GB for standard tryptic digestions.
+
+`-Xmx32g` specifies the maximum memory assigned to the Java virtual machine. In this example, the maximum value is 32 GB. This should be changed to suit your computer configuration.
 
 Detailed command line options can be displayed with:
-```
-java -jar <path to msfragger.jar file>
-```
+- `java -jar MSFragger.jar --help`
 
 
 **Linux users:**
