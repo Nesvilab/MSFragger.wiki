@@ -4,7 +4,7 @@ If running in the command line or through the Proteome Discoverer node, Thermo .
 
 
 ## Downloading MSFragger
-If you haven't downloaded MSFragger before, please complete steps 1-3. To upgrade to the most recent version from a previously downloaded version (JAR file), skip to step 3. Make sure Oracle Java 8 Runtime Environment is installed (www.java.com).
+If you haven't downloaded MSFragger before, please complete steps 1-3. To upgrade to the most recent version from a previously downloaded version (JAR file), skip to step 3. Make sure Oracle Java 8 Runtime Environment is [installed](https://www.java.com/en/download/manual.jsp).
 
 1.	Complete the [license agreement form](http://inventions.umich.edu/technologies/7143_msfragger-ultrafast-and-comprehensive-identification-of-peptides-from-tandem-mass-spectra).
 2.	Download the initial release of MSFragger software using instructions received by email.
