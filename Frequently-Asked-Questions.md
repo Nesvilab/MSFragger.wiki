@@ -22,3 +22,32 @@
 *Q:* __Can low resolution (e.g. ion trap) MS/MS data be used in MSFragger?__
 
 *A:* Low resolution MS/MS spectra are suitable for closed searches, but we recommend open searches only be performed on high mass accuracy MS/MS spectra (e.g acquired in an Orbitrap or high-res TOF).
+
+
+*Q:* __How should experiments with multiple fractions or experimental groups be handled in FragPipe?__
+
+*A:* Select 'Multi-Experiment Report' in the 'Report' tab of FragPipe, and assign labels to each experimental condition in the 'Select LC/MS Files' tab, e.g.:
+
+File | Experiment/Group
+------------ | -------------
+file1.mzML | A
+file2.mzML | A
+file3.mzML | A
+file4.mzML | B
+file5.mzML | B
+file6.mzML | B
+
+In this case, the first three files will be combined in A, and the other three in B. Each result file (`combined_peptide.tsv` and `combined_protein.tsv`) will have just two columns (A and B) with spectral counts or intensity-based quantification.
+
+If the files are biological replicates, and you want to obtain a separate result for each file, then you can assign separate labels for each, e.g.:
+
+File | Experiment/Group
+------------ | -------------
+file1.mzML | A1
+file2.mzML | A2
+file3.mzML | A3
+file4.mzML | B1
+file5.mzML | B2
+file6.mzML | B3
+
+The summary tables will then have quantification separately for A1..A3, B1..B3.
