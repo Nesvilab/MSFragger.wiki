@@ -21,7 +21,7 @@
 
 *Q:* __Can low resolution (e.g. ion trap) MS/MS data be used in MSFragger?__
 
-*A:* Low resolution MS/MS spectra are suitable for closed searches, but we recommend open searches only be performed on high mass accuracy MS/MS spectra (e.g acquired in an Orbitrap or high-res TOF).
+*A:* Low resolution MS/MS spectra are suitable for closed searches, but we recommend open searches only be performed on high mass accuracy MS/MS spectra (e.g acquired in an Orbitrap or high-res TOF).<br><br>
 
 
 *Q:* __How should experiments with multiple fractions or experimental groups be handled in FragPipe?__
@@ -50,4 +50,4 @@ file4.mzML | B1
 file5.mzML | B2
 file6.mzML | B3
 
-The summary tables will then have quantification separately for A1..A3, B1..B3.
+The summary tables will then have quantification separately for A1..A3, B1..B3.<br><br>
