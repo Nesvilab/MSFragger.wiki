@@ -30,24 +30,24 @@
 
 File | Experiment/Group
 ------------ | -------------
-file1.mzML | A
-file2.mzML | A
-file3.mzML | A
-file4.mzML | B
-file5.mzML | B
-file6.mzML | B
+file1.mzML | 1_1
+file2.mzML | 1_1
+file3.mzML | 1_1
+file4.mzML | 1_2
+file5.mzML | 1_2
+file6.mzML | 1_2
 
-In this case, the first three files will be combined in A, and the other three in B. Each result file (`combined_peptide.tsv` and `combined_protein.tsv`) will have just two columns (A and B) with spectral counts or intensity-based quantification.
+where the numbers before `_` indicate biological replicates and the numbers after `_` indicate replicates in each biological replicate. In this example, the first three files will be combined in 1_1, and the other three in 1_2. Each result file (`combined_peptide.tsv` and `combined_protein.tsv`) will have just two columns (1_1 and 1_2) with spectral counts and/or intensity-based quantification.
 
-If the files are biological replicates, and you want to obtain a separate result for each file, then you can assign separate labels for each, e.g.:
+If you want to obtain a separate result for each file, then you can assign separate labels for each, e.g.:
 
 File | Experiment/Group
 ------------ | -------------
-file1.mzML | A1
-file2.mzML | A2
-file3.mzML | A3
-file4.mzML | B1
-file5.mzML | B2
-file6.mzML | B3
+file1.mzML | 1_1
+file2.mzML | 1_2
+file3.mzML | 1_3
+file4.mzML | 2_1
+file5.mzML | 2_2
+file6.mzML | 2_3
 
-The summary tables will then have quantification separately for A1..A3, B1..B3.<br><br>
+The summary tables will then have quantification separately for 1_1..1_3, 2_1..2_3.<br><br>
