@@ -19,6 +19,13 @@
 *A:* First make sure a 64-bit (x64) version of Java runtime environment is installed. (The latest version of JRE, which is 64-bit, can be downloaded [here](https://www.java.com/en/download/manual.jsp).) If you’re using MSFragger in the command line, make sure to specify the appropriate amount of memory given your hardware configuration (e.g. `-Xmx32G` to use 32 GB). The database splitting option (available in FragPipe and through the command line) can be used to reduce the size of the in-memory fragment ion index that MSFragger generates. If you still run out of memory, you can reduce the size of the fragment ion index a few ways, 1) use only reviewed sequences in your fasta database, 2) decrease digest_max_length, 3) remove some variable modifications, 4) try a fully-enzymatic search.<br><br>
 
 
+*Q:* __What is the difference between "precursor_mass_lower/upper" and "precursor_true_tolerance"?__
+
+*A:* The `precursor_mass_lower/upper` is the actually precursor mass boundaries used in search. For example, `precursor_mass_lower = -20, precursor_mass_upper = 20, precursor_mass_units = 1` would result in 20 ppm precursor mass tolerance, which is a normal closed search. On the other hand, `precursor_mass_lower = -150, precursor_mass_upper = 500, precursor_mass_units = 0` would be an open search with [-150, 500] Da precursor mass window.
+
+The precursor_true_tolerance is used to break ties in open search and is also used as `precursor_mass_lower/upper` in the first search (if applicable). For example, if set `precursor_true_tolerance = 20, precursor_true_units = 1`, MSFragger would use `precursor_mass_lower = -20, precursor_mass_upper = 20, precursor_mass_units = 1` in the first search no matter what the actual `precursor_mass_lower/upper` values were.<br><br>
+
+
 *Q:* __Can low resolution (e.g. ion trap) MS/MS data be used in MSFragger?__
 
 *A:* Low resolution MS/MS spectra are suitable for closed searches, but we recommend open searches only be performed on high mass accuracy MS/MS spectra (e.g acquired in an Orbitrap or high-res TOF).<br><br>
