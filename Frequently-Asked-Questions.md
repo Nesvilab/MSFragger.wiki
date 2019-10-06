@@ -37,7 +37,7 @@ file4.mzML | 1_2
 file5.mzML | 1_2
 file6.mzML | 1_2
 
-where the numbers before `_` indicate biological replicates and the numbers after `_` indicate replicates in each biological replicate. In this example, the first three files will be combined in 1_1, and the other three in 1_2. Each result file (`combined_peptide.tsv` and `combined_protein.tsv`) will have just two columns (1_1 and 1_2) with spectral counts and/or intensity-based quantification.
+where the numbers before `_` indicate biological replicates and the numbers after `_` indicate replicates in each biological replicate. In this example, the first three files will be combined in `1_1`, and the other three in `1_2`. Each result file (`combined_peptide.tsv` and `combined_protein.tsv`) will have just two columns (`1_1` and `1_2`) with spectral counts and/or intensity-based quantification.
 
 If you want to obtain a separate result for each file, then you can assign separate labels for each, e.g.:
 
@@ -50,4 +50,4 @@ file4.mzML | 2_1
 file5.mzML | 2_2
 file6.mzML | 2_3
 
-The summary tables will then have quantification separately for 1_1..1_3, 2_1..2_3.<br><br>
+The summary tables will then have quantification separately for `1_1`...`1_3`, `2_1`...`2_3`.<br><br>
