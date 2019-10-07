@@ -21,9 +21,9 @@
 
 *Q:* __What is the difference between "precursor_mass_lower/upper" and "precursor_true_tolerance"?__
 
-*A:* The `precursor_mass_lower/upper` is the actually precursor mass boundaries used in search. For example, `precursor_mass_lower = -20, precursor_mass_upper = 20, precursor_mass_units = 1` would result in 20 ppm precursor mass tolerance, which is a normal closed search. On the other hand, `precursor_mass_lower = -150, precursor_mass_upper = 500, precursor_mass_units = 0` would be an open search with [-150, 500] Da precursor mass window.
+*A:* The `precursor_mass_lower/upper` parameters are the precursor mass boundaries used in search. For example, `precursor_mass_lower = -20, precursor_mass_upper = 20, precursor_mass_units = 1` would result in 20 ppm precursor mass tolerance, default for a closed search. On the other hand, `precursor_mass_lower = -150, precursor_mass_upper = 500, precursor_mass_units = 0` would be an open search with [-150, +500] Da precursor mass window.
 
-The precursor_true_tolerance is used to break ties in open search and is also used as `precursor_mass_lower/upper` in the first search (if applicable). For example, if set `precursor_true_tolerance = 20, precursor_true_units = 1`, MSFragger would use `precursor_mass_lower = -20, precursor_mass_upper = 20, precursor_mass_units = 1` in the first search no matter what the actual `precursor_mass_lower/upper` values were.<br><br>
+The precursor_true_tolerance is used to break ties in open searches and is also used as `precursor_mass_lower/upper` in the first search (if applicable). For example, if `precursor_true_tolerance = 20, precursor_true_units = 1`, MSFragger would use `precursor_mass_lower = -20, precursor_mass_upper = 20, precursor_mass_units = 1` in the first search no matter what the `precursor_mass_lower/upper` values were.<br><br>
 
 
 *Q:* __Can low resolution (e.g. ion trap) MS/MS data be used in MSFragger?__
