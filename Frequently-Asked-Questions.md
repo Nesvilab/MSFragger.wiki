@@ -62,4 +62,4 @@ The summary tables will then have quantification separately for `1_1`...`1_3`, `
 
 *Q:* __Why do I see 'WARNING: cannot open data file' and 'WARNING: CANNOT correct data file' when running PeptideProphet (with FragPipe or command line philosopher)?__
 
-*A:* These warnings are from PeptideProphet, and can be ignored.<br><br>
+*A:* These warnings are from PeptideProphet and can be ignored.<br><br>
