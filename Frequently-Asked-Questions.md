@@ -58,3 +58,8 @@ file5.mzML | 2_2
 file6.mzML | 2_3
 
 The summary tables will then have quantification separately for `1_1`...`1_3`, `2_1`...`2_3`.<br><br>
+
+
+*Q:* __Why do I see 'WARNING: cannot open data file' and 'WARNING: CANNOT correct data file' when running PeptideProphet (with FragPipe or command line philosopher)?__
+
+*A:* These warnings are from PeptideProphet, and can be ignored.<br><br>
