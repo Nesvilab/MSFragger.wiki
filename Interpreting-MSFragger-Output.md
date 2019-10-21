@@ -28,3 +28,6 @@ The output fields of the TSV file (if enabled) produced by MSFragger are listed 
 23. The second best hyperscore from the ion matching with delta mass.
 24. The difference between the best and the second best hyperscore from the ion matching with delta mass.
 25. Alternative protein accessions.
+
+#### Disclaimer
+The pepXML files produced by MSFragger may has additional attributes (e.g., `uncalibrated_precursor_neutral_mass` and `ion_mobility`) no in the [schema](http://sashimi.sourceforge.net/schema_revision/pepXML/pepXML_v118.xsd). According to our test, both [PeptideProphet](http://peptideprophet.sourceforge.net/) and [Philosopher](https://philosopher.nesvilab.org/) can process those additional attributes.
