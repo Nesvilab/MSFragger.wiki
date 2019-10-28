@@ -33,7 +33,10 @@ The precursor_true_tolerance is used to break ties in open searches and is also 
 
 *Q:* __How should experiments with multiple fractions or experimental groups be handled in FragPipe?__
 
-*A:* Select 'Multi-Experiment Report' in the 'Report' tab of FragPipe, and assign labels to each experimental condition in the 'Select LC/MS Files' tab, e.g.:
+*A:* See [this section](https://msfragger.nesvilab.org/tutorial_fragpipe.html#group-input-files) of the FragPipe tutorial.
+
+<!---
+Select 'Multi-Experiment Report' in the 'Report' tab of FragPipe, and assign labels to each experimental condition in the 'Select LC/MS Files' tab, e.g.:
 
 File | Experiment/Group
 ------------ | -------------
@@ -58,8 +61,13 @@ file5.mzML | 2_2
 file6.mzML | 2_3
 
 The summary tables will then have quantification separately for `1_1`...`1_3`, `2_1`...`2_3`. For more help, see our [tutorial on using FragPipe](https://msfragger.nesvilab.org/tutorial_fragpipe.html).<br><br>
-
+--><br>
 
 *Q:* __Why do I see 'WARNING: cannot open data file' and 'WARNING: CANNOT correct data file' when running PeptideProphet (with FragPipe or command line philosopher)?__
 
 *A:* These warnings are from PeptideProphet and can be ignored.<br><br>
+
+*Q:* __Why is the reported number of missed cleavages in a peptide different than I expect?__
+
+*A:* PeptideProphet does not consider a cleavage site missed if it is right next to another cleavage site, e.g. the number of missed cleavage sites in the peptide APTTDEDKK would be changed from 1 to 0 by PeptideProphet.<br><br>
+
