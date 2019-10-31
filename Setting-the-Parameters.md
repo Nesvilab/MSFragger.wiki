@@ -1,5 +1,7 @@
-
 ## General Parameters
+
+#### Example parameter files (for closed, non-specific, and open searches) can be found [here](https://github.com/Nesvilab/MSFragger/tree/master/parameter_files).
+
 ### num_threads
 * Number of CPU threads to use. Should be set to the number of logical processors. A value of 0  (auto-detect) will cause MSFragger to use the auto-detected number of processors.
 * Default: 0
