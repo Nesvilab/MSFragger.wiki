@@ -43,6 +43,10 @@
 * Perform mass calibration (0 for OFF, 1 for ON, 2 for ON and find optimal parameters).
 * Default: 2
 
+### write_calibrated_mgf
+* Write calibrated spectra to MGF files (0 for no and 1 for yes).
+* Default: 1
+
 ### decoy_prefix
 * Prefix added to the decoy protein ID.
 * No default value.
@@ -152,7 +156,7 @@ variable_mod_02 = 42.0106 [^
 
 ### allow_multiple_variable_mods_on_residue
 * Allow each amino acid to be modified by multiple variable modifications (0 or 1).
-* Default: 1
+* Default: 0
 
 ### max_variable_mods_per_mod
 * Maximum number of residues that can be occupied by each variable modification (maximum of 5).
@@ -228,7 +232,7 @@ variable_mod_02 = 42.0106 [^
 * Default: 2
 
 ### min_matched_fragments
-* Minimum number of matched peaks for PSM to be reported. We recommend a minimum of 4 for narrow window searching and 6 for open searches.
+* Minimum number of matched peaks for PSM to be reported. We recommend a minimum of 4 for all types of searching.
 * Default: 4
 
 ### output_file_extension
