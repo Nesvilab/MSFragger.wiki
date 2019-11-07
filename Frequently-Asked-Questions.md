@@ -9,9 +9,9 @@
 *A:* Yes. Philosopher can download and format a database for you (including the addition of reversed/decoy sequences). Custom databases can also be generated and formatted by Philosopher. See [this page](https://github.com/Nesvilab/philosopher/wiki/Database) for more information & usage examples. <br><br>
 
 
-*Q:* __How can I convert raw MS/MS files to mzML for MSFragger searches?__
+*Q:* __Do I need to convert raw MS/MS files to mzML for MSFragger searches?__
 
-*A:* We recommend using the msconvert tool from ProteoWizard. A tutorial can be found [here](https://msfragger.nesvilab.org/tutorial_convert.html).<br><br>
+*A:* MSFragger/Philosopher can analyze Thermo .raw files, but mzML files are required for quantification. We recommend using the msconvert tool from ProteoWizard. The Bruker timsTOF .d raw spectral format can be searched and quantified through FragPipe. Bruker .d files can also be converted to mzML if desired. A tutorial can be found [here](https://msfragger.nesvilab.org/tutorial_convert.html).<br><br>
 
 
 *Q:* __How can I analyze TMT-labeled data with MSFragger/Philosopher?__
