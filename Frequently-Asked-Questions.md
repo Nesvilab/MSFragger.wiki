@@ -16,7 +16,7 @@
 
 *Q:* __How can I analyze TMT-labeled data with MSFragger/Philosopher?__
 
-*A:* MSFragger and Philosopher currently support 6, 10, 11, and 16-plex TMT quantification. MSFragger search parameters should be set to have the isobaric TMT label as a variable modification on the peptide N-terminus and as a fixed modification on lysine. See this [Philosopher tutorial](https://github.com/Nesvilab/philosopher/wiki/Simple-Data-Analysis) for a step-by-step example of TMT searching and quantification.<br><br>
+*A:* MSFragger and Philosopher currently support 6, 10, 11, and 16-plex TMT quantification. MSFragger search parameters should be set to have the isobaric TMT label as a variable modification on the peptide N-terminus (`229.162932 n^_`) and as a fixed modification on lysine. See this [Philosopher tutorial](https://github.com/Nesvilab/philosopher/wiki/Simple-Data-Analysis) for a step-by-step example of TMT searching and quantification.<br><br>
 
 
 *Q:* __I got a memory error when I tried to run MSFragger. What can I do?__
