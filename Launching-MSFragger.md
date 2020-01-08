@@ -5,7 +5,7 @@ We always recommend [upgrading](https://msfragger.arsci.com/upgrader/) to the mo
 
 Place the MSFragger.jar file in your working directory and modify the parameter file (.params) to reference your protein database.
 
-Since 2.0, MSFragger supports reading both Thermo `.raw` and Bruker `.d` formats directly. Download the `zip` file from [https://msfragger.arsci.com/upgrader/](https://msfragger.arsci.com/upgrader/) and put the `ext` folder in the same directory as the JAR file.
+To read Thermo `.raw` or Bruker `.d` formats directly, make sure the `ext` folder (from the de-compressed .zip release of MSFragger) is in the same directory as the JAR file.
 
 Determine the amount of system memory that you would like to make available to MSFragger. This will be specified by the Java maximum heap size parameter `-Xmx (e.g. -Xmx3700m for 3700 MB or -Xmx32g for 32 GB)`.  
 
