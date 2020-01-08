@@ -1,7 +1,7 @@
   * [Overview](Home)
   * [Preparing MSFragger](Preparing-MSFragger)
     * [Preparing input files](Preparing-MSFragger#Preparing-Input-Files)
-    * [Downloading MSFragger](Preparing-MSFragger#Downloading-MSFragger)
+    * [Downloading/upgrading MSFragger](Preparing-MSFragger#Downloading-MSFragger)
   * [Setting the Parameters](Setting-the-Parameters)
     * [General parameters](Setting-the-Parameters#General-Parameters)
     * [Search parameters](Setting-the-Parameters#Search-Parameters)
