@@ -11,7 +11,8 @@
 
 *Q:* __Do I need to convert raw MS/MS files to mzML for MSFragger searches?__
 
-*A:* MSFragger/Philosopher can analyze Thermo .raw files, but mzML files are required for quantification. We recommend using the msconvert tool from ProteoWizard. The Bruker timsTOF .d raw spectral format can be searched and quantified through FragPipe. Bruker .d files can also be converted to mzML if desired. A tutorial can be found [here](https://msfragger.nesvilab.org/tutorial_convert.html).<br><br>
+*A:* MSFragger/Philosopher can analyze Thermo .raw files, but mzML files are required for quantification. The Bruker timsTOF .d raw spectral format can be searched and quantified through FragPipe. Bruker .d files can also be converted to mzML if desired. Complete workflow compatibility information is shown below. A format conversion tutorial can be found [here](https://msfragger.nesvilab.org/tutorial_convert.html).
+![](https://raw.githubusercontent.com/Nesvilab/MSFragger/master/images/workflow_support.png)<br><br>
 
 
 *Q:* __How can I analyze TMT-labeled data with MSFragger/Philosopher?__
