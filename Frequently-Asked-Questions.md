@@ -20,6 +20,11 @@
 *A:* MSFragger and Philosopher currently support 6, 10, 11, and 16-plex TMT quantification. MSFragger search parameters should be set to have the isobaric TMT label as a variable modification on the peptide N-terminus (`229.162932 n^_`) and as a fixed modification on lysine. See this [Philosopher tutorial](https://github.com/Nesvilab/philosopher/wiki/TMT-Analysis) for a step-by-step example of TMT searching and quantification.<br><br>
 
 
+*Q:* __Can I use MSFragger results from TIMS-TOF PASEF data with Skyline?__
+
+*A:* Yes! See [this](https://msfragger.nesvilab.org/tutorial_pasef_skyline.html) tutorial on importing validated PASEF results into Skyline.<br><br>
+
+
 *Q:* __I got a memory error when I tried to run MSFragger. What can I do?__
 
 *A:* First make sure a 64-bit (x64) version of Java runtime environment is installed. (The latest version of JRE, which is 64-bit, can be downloaded [here](https://www.java.com/en/download/manual.jsp).) If you’re using MSFragger in the command line, make sure to specify the appropriate amount of memory given your hardware configuration (e.g. `-Xmx32G` to use 32 GB). The database splitting option (available in FragPipe and through the command line) can be used to reduce the size of the in-memory fragment ion index that MSFragger generates. If you still run out of memory, you can reduce the size of the fragment ion index a few ways, 1) use only reviewed sequences in your fasta database, 2) decrease digest_max_length, 3) remove some variable modifications, 4) try a fully-enzymatic search.<br><br>
