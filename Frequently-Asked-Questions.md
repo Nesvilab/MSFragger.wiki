@@ -11,8 +11,18 @@
 
 *Q:* __Do I need to convert raw MS/MS files to mzML for MSFragger searches?__
 
-*A:* MSFragger/Philosopher can analyze Thermo .raw files, but mzML files are required for quantification. The Bruker timsTOF .d raw spectral format can be searched and quantified through FragPipe. Bruker .d files can also be converted to mzML if desired. Complete workflow compatibility information is shown below. A format conversion tutorial can be found [here](https://msfragger.nesvilab.org/tutorial_convert.html).
-![](https://raw.githubusercontent.com/Nesvilab/MSFragger/master/images/workflow_support.png)<br><br>
+*A:* MSFragger/Philosopher can analyze Thermo .raw files, but mzML files are required for quantification. The Bruker timsTOF .d raw spectral format can be searched and quantified through FragPipe. Bruker .d files can also be converted to mzML if desired, but .d files are recommended. Complete workflow compatibility information is shown below. A format conversion tutorial can be found [here](https://msfragger.nesvilab.org/tutorial_convert.html).
+
+|               | Thermo/Sciex .mzML | Thermo .raw | Bruker .d |
+| ------------- | ------------- | ------------- | ------------- |
+| MSFragger search           |  &#10004;  |  &#10004;  |  &#10004;   |
+| Label-free quantification  |  &#10004;  |            |  &#10004;   |
+| Spectral library generation|  &#10004;  |            |  &#10004; * |
+| Crystal-C                  |  &#10004;  |  &#10004;  |             |
+| PTMShepherd                |  &#10004;  |            |             |
+
+*via Skyline or easyPQP
+<br><br>
 
 
 *Q:* __How can I analyze TMT-labeled data with MSFragger/Philosopher?__
@@ -20,9 +30,10 @@
 *A:* MSFragger and Philosopher currently support 6, 10, 11, and 16-plex TMT quantification. MSFragger search parameters should be set to have the isobaric TMT label as a variable modification on the peptide N-terminus (`229.162932 n^_`) and as a fixed modification on lysine. See this [Philosopher tutorial](https://github.com/Nesvilab/philosopher/wiki/TMT-Analysis) for a step-by-step example of TMT searching and quantification.<br><br>
 
 
-*Q:* __Can I use MSFragger results from TIMS-TOF PASEF data with Skyline?__
+*Q:* __Can I use MSFragger results with Skyline?__
 
-*A:* Yes! See [this](https://msfragger.nesvilab.org/tutorial_pasef_skyline.html) tutorial on importing validated PASEF results into Skyline.<br><br>
+*A:* MSFragger search results from both Thermo Orbitrap data and Bruker TIMS-TOF data can be used with Skyline.
+See [this](https://msfragger.nesvilab.org/tutorial_pasef_skyline.html) tutorial on importing validated TIMS-TOF PASEF results into Skyline. Similar steps can be followed to import MSFragger results from Thermo data, see the Skyline documentation for more information. <br><br>
 
 
 *Q:* __I got a memory error when I tried to run MSFragger. What can I do?__
