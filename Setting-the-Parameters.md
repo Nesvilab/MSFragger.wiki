@@ -72,7 +72,7 @@
 * Default: (-1.5, 3.5)
 
 ### fragment_ion_series
-* Ion series used in search. Can be the combinations of a, b, c, x, y, or z.
+* Ion series used in search. Can be the combinations of a, b, c, x, y, z, b-18, or y-18.
 * Default: b,y
 
 ### precursor_charge
@@ -130,8 +130,8 @@
 * Specifies the trimming of a protein N-terminal methionine as a variable modification (0 or 1).
 * Default: 1
 
-### variable_mod_01 .. 07
-* Sets variable modifications (variable_mod_01 to variable_mod_07). Space separated values with 1st value being the modification mass and the second being the residues (specified consecutively as a string) it modifies.
+### variable_mod_01 .. 16
+* Sets variable modifications (variable_mod_01 to variable_mod_16). Space separated values with 1st value being the modification mass and the second being the residues (specified consecutively as a string) it modifies.
 ```
 * is used to represent any amino acid
 ^ is used to represent a terminus
@@ -142,24 +142,24 @@ c is a modifier for peptide C-terminal
 ```
 * Syntax Examples:
 ```
-15.9949 M (for oxidation on methionine)
-79.66331 STY (for phosphorylation)
--17.0265 nQnC (for pyro-Glu or loss of ammonia at peptide N-terminal)
+15.9949 M 3 (for oxidation on methionine)
+79.66331 STY 3 (for phosphorylation)
+-17.0265 nQnC 3 (for pyro-Glu or loss of ammonia at peptide N-terminal)
 n^ (put the modification on the peptide N-terminus itself)
 n* (put it on any amino acid that is located at peptide N-terminus (vs. e.g. -17 nQ that puts it on N-terminal Q only). There may not be a difference in the results but there is a big difference in the number of peptide candidates generated for scoring.)
 ```
 * Default:
 ```
-variable_mod_01 = 15.9949 M
-variable_mod_02 = 42.0106 [^
+variable_mod_01 = 15.9949 M 3
+variable_mod_02 = 42.0106 [^ 1
 ```
 
 ### allow_multiple_variable_mods_on_residue
 * Allow each amino acid to be modified by multiple variable modifications (0 or 1).
 * Default: 0
 
-### max_variable_mods_per_mod
-* Maximum number of residues that can be occupied by each variable modification (maximum of 5).
+### max_variable_mods_per_peptide
+* Maximum total number of variable modifications per peptide. (maximum of 5).
 * Default: 3
 
 ### max_variable_mods_combinations
@@ -204,6 +204,11 @@ variable_mod_02 = 42.0106 [^
 ### intensity_transform
 * If need to transform peak intensities with sqrt root. 0 = not transform; 1 = transform using sqrt root.
 * Default: 0
+
+
+### deisotope
+* Deisotoping MS/MS spectra. 0 = not deisotope; 1 = Deisotope and assume singleton peaks singly charged; 2 = Deisotope, and assume singleton peaks singly or doubly charged.
+* Default: 1
 
 
 ## Open Search
