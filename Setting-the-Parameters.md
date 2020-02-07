@@ -48,7 +48,7 @@
 * Default: 1
 
 ### decoy_prefix
-* Prefix added to the decoy protein ID.
+* Prefix added to the decoy protein ID. Used for parameter optimization only.
 * No default value.
 
 ### isotope_error
