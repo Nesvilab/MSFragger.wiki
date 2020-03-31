@@ -6,7 +6,7 @@
 
 *Q:* __Does MSFragger require decoys in the FASTA sequence database?__
 
-*A:* Yes. But if you are using MSFragger inside [PD-Nodes](https://github.com/Nesvilab/PD-Nodes), please do NOT include decoys. Philosopher can download and format a database for you (including the addition of reversed/decoy sequences). Custom databases can also be generated and formatted by Philosopher. See [this page](https://github.com/Nesvilab/philosopher/wiki/Database) for more information & usage examples. <br><br>
+*A:* Yes, but if you are using MSFragger inside [PD-Nodes](https://github.com/Nesvilab/PD-Nodes), please do NOT include decoys. Philosopher can download and format a database for you (including the addition of reversed/decoy sequences). Custom databases can also be generated and formatted by Philosopher. See [this page](https://github.com/Nesvilab/philosopher/wiki/Database) for more information & usage examples. <br><br>
 
 
 *Q:* __Do I need to convert raw MS/MS files to mzML for MSFragger searches?__
