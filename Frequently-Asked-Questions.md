@@ -93,7 +93,7 @@ The summary tables will then have quantification separately for `1_1`...`1_3`, `
 
 *A:* PeptideProphet does not consider a cleavage site missed if it is right next to another cleavage site, e.g. the number of missed cleavage sites in the peptide APTTDEDKK would be changed from 1 to 0 by PeptideProphet.<br><br>
 
-*Q:* Why can't I see the MSFragger-PD node after the installation?
+*Q:* __Why can't I see the MSFragger-PD node after the installation?__
 
 *A:* Please check if you (1) have .Net 4.7 or above installed in your computer, (2) need to unblock the file before installation (click [here](https://scruffyduck.screenstepslive.com/s/help_docs/m/20268/l/892318-could-not-load-file-or-assembly-xxxx-or-one-of-its-dependencies-exception-from-hresult-0x80131515) for more details).<br><br>
 
