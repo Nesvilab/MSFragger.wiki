@@ -6,7 +6,7 @@
 
 *Q:* __Does MSFragger require decoys in the FASTA sequence database?__
 
-*A:* Yes, but if you are using MSFragger inside [PD-Nodes](https://github.com/Nesvilab/PD-Nodes), please do NOT include decoys. Philosopher can download and format a database for you (including the addition of reversed/decoy sequences). Custom databases can also be generated and formatted by Philosopher. See [this page](https://github.com/Nesvilab/philosopher/wiki/Database) for more information & usage examples. <br><br>
+*A:* Yes, but if you are using MSFragger inside [PD-Nodes](https://github.com/Nesvilab/PD-Nodes), please do NOT include decoys. Philosopher/FragPipe can download and format a custom database for you (including the addition of reversed/decoy sequences). See [this page](https://github.com/Nesvilab/philosopher/wiki/Database) for more information about using Philosopher to prepare sequence databases. <br><br>
 
 
 *Q:* __Do I need to convert raw MS/MS files to mzML for MSFragger searches?__
@@ -16,18 +16,17 @@
 |               | Thermo/Sciex .mzML | Thermo .raw | Bruker .d |
 | ------------- | ------------- | ------------- | ------------- |
 | MSFragger search           |  &#10004;  |  &#10004;  |  &#10004;   |
-| Label-free quantification  |  &#10004;  |            |  &#10004;   |
-| Spectral library generation|  &#10004;  |            |  &#10004; * |
+| Label-free quantification  |  &#10004;  |  &#10004;  |  &#10004;   |
+| TMT/iTRAQ quantification   |  &#10004;  |            |             |
 | Crystal-C                  |  &#10004;  |  &#10004;  |             |
-| PTMShepherd                |  &#10004;  |            |             |
+| PTMShepherd                |  &#10004;  |  &#10004;  |  &#10004;   |
+| Spectral library generation|  &#10004;  |            |  &#10004;   |
 
-*via Skyline or easyPQP
-<br><br>
-
+<br>
 
 *Q:* __How can I analyze TMT-labeled data with MSFragger/Philosopher?__
 
-*A:* MSFragger and Philosopher currently support 6, 10, 11, and 16-plex TMT quantification. MSFragger search parameters should be set to have the isobaric TMT label as a variable modification on the peptide N-terminus (`229.162932 n^_`) and as a fixed modification on lysine. See this [Philosopher tutorial](https://github.com/Nesvilab/philosopher/wiki/TMT-Analysis) for a step-by-step example of TMT searching and quantification.<br><br>
+*A:* MSFragger and Philosopher (via FragPipe) currently support TMT 6, 10, 11, and 16-plex, and iTRAQ 4 and 8-plex. Workflows for each are available in [FragPipe](). For command line use, see this [Philosopher tutorial](https://github.com/Nesvilab/philosopher/wiki/TMT-Analysis) for a step-by-step example of TMT searching and quantification. The high-throughput Philosopher [pipeline](https://github.com/Nesvilab/philosopher/wiki/Pipeline-mode-for-TMT-analysis) function can also be used for large-scale isobaric labeling experiments.<br><br>
 
 
 *Q:* __Can I use MSFragger results with Skyline?__
@@ -55,7 +54,7 @@ The precursor_true_tolerance is used to break ties in open searches and is also 
 
 *Q:* __How should experiments with multiple fractions or experimental groups be handled in FragPipe?__
 
-*A:* See [this section](https://msfragger.nesvilab.org/tutorial_fragpipe.html#group-input-files) of the FragPipe tutorial.
+*A:* See [this section](https://msfragger.nesvilab.org/tutorial_fragpipe.html#multi-experiment-report) of the FragPipe tutorial.
 
 <!---
 Select 'Multi-Experiment Report' in the 'Report' tab of FragPipe, and assign labels to each experimental condition in the 'Select LC/MS Files' tab, e.g.:
@@ -97,3 +96,12 @@ The summary tables will then have quantification separately for `1_1`...`1_3`, `
 
 *A:* Please check if you (1) have .Net 4.7 or above installed in your computer, (2) need to unblock the file before installation (click [here](https://scruffyduck.screenstepslive.com/s/help_docs/m/20268/l/892318-could-not-load-file-or-assembly-xxxx-or-one-of-its-dependencies-exception-from-hresult-0x80131515) for more details).<br><br>
 
+*Q:* __I got an error trying to generate a spectral library with EasyPQP. What can I do?__
+
+*A:* Please check that the appropriate 'MS data type' is selected for your LC-MS files on the 'Workflow' tab of FragPipe. Also make sure you have the latest version of EasyPQP by opening Anaconda Prompt and running these two commands:
+
+`pip uninstall --yes easypqp`
+
+`pip install git+https://github.com/grosenberger/easypqp.git@master`
+
+<br><br>
