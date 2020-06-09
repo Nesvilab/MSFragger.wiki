@@ -11,7 +11,7 @@
 
 *Q:* __Do I need to convert raw MS/MS files to mzML for MSFragger searches?__
 
-*A:* MSFragger/Philosopher can analyze Thermo .raw files, but mzML files are required for quantification. The Bruker timsTOF .d raw spectral format can be searched and quantified through FragPipe. Bruker .d files can also be converted to mzML if desired, but .d files are recommended. Complete workflow compatibility information is shown below. A format conversion tutorial can be found [here](https://msfragger.nesvilab.org/tutorial_convert.html).
+*A:* MSFragger/Philosopher can analyze Thermo .raw files, but mzML files are required for TMT/iTRAQ quantification (see this Thermo .raw -> .mzML conversion [tutorial](https://msfragger.nesvilab.org/tutorial_convert.html)). Searching and label-free quantification of Bruker timsTOF data can be done through FragPipe. Complete workflow compatibility information is shown below.
 
 |               | Thermo/Sciex .mzML | Thermo .raw | Bruker .d |
 | ------------- | ------------- | ------------- | ------------- |
@@ -24,9 +24,9 @@
 
 <br>
 
-*Q:* __How can I analyze TMT-labeled data with MSFragger/Philosopher?__
+*Q:* __How can I analyze TMT-labeled data with MSFragger/Philosopher/FragPipe?__
 
-*A:* MSFragger and Philosopher (via FragPipe) currently support TMT 6, 10, 11, and 16-plex, and iTRAQ 4 and 8-plex. Workflows for each are available in [FragPipe](). For command line use, see this [Philosopher tutorial](https://github.com/Nesvilab/philosopher/wiki/TMT-Analysis) for a step-by-step example of TMT searching and quantification. The high-throughput Philosopher [pipeline](https://github.com/Nesvilab/philosopher/wiki/Pipeline-mode-for-TMT-analysis) function can also be used for large-scale isobaric labeling experiments.<br><br>
+*A:* We currently support TMT 6, 10, 11, and 16-plex, and iTRAQ 4 and 8-plex quantification from the mzML file format. Workflows for each are available in [FragPipe](http://fragpipe.nesvilab.org/). For command line use, see this [Philosopher tutorial](https://github.com/Nesvilab/philosopher/wiki/TMT-Analysis) for a step-by-step example of TMT searching and quantification. The high-throughput Philosopher [pipeline](https://github.com/Nesvilab/philosopher/wiki/Pipeline-mode-for-TMT-analysis) function can also be used for large-scale isobaric labeling experiments.<br><br>
 
 
 *Q:* __Can I use MSFragger results with Skyline?__
