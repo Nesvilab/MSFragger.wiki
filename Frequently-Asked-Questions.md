@@ -105,13 +105,13 @@ The summary tables will then have quantification separately for `1_1`...`1_3`, `
 `pip install git+https://github.com/grosenberger/easypqp.git@master`
 
 
-*Q:* __FragPipe does not receive update notification. How can I update the tools manually?__
+*Q:* __I got an error when trying to update FragPipe. How can I update the tools manually?__
 
-*A:* It's easy:
-* Go to: [https://github.com/Nesvilab/FragPipe/tree/updates/MSFragger-GUI/updates](https://github.com/Nesvilab/FragPipe/tree/updates/MSFragger-GUI/updates).
-* Download zip files there, save it to the root folder of your FP install.
-* Unpack the zip (using extract here option of your archiver, so that it maintains the folder structure).
-* You should now have `<FP-install>/tools/xxx.jar` file.
-* Just run FP as you would normally. You it should use the updated version.
+*A:* If GitHub cannot be reached by FragPipe (due to a firewall or some other restriction), you can install the update manually by following these steps:
+1)  Go to: [https://github.com/Nesvilab/FragPipe/tree/updates/MSFragger-GUI/updates](https://github.com/Nesvilab/FragPipe/tree/updates/MSFragger-GUI/updates).
+2) Download zip files there, save it to the root folder of your FragPipe install.
+3) Unpack the zip (using extract here option of your archiver, so that it maintains the folder structure).
+4) You should now have `<FP-install>/tools/xxx.jar` file.
+5) Run FragPipe as you would normally, it should now be updated.
 
 <br><br>
