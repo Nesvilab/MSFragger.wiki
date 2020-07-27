@@ -1,4 +1,4 @@
-## Run MSFragger in the command line
+### Complete workflows can be run with [FragPipe](https://fragpipe.nesvilab.org/). To run MSFragger searches in the command line:
 We always recommend [upgrading](https://msfragger.arsci.com/upgrader/) to the most recent release of MSFragger. To read Thermo or Bruker raw files, select the latest .zip release.
 
 **Windows users:**
