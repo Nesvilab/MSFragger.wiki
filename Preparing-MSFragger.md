@@ -9,7 +9,7 @@ MSFragger is freely available for academic research, non-commercial or education
 ## Obtaining MSFragger (Commercial License)
 For any uses other than academic research, non-commercial or educational purposes, Commercial Use License is required. 
 
-1. Please Complete the [license agreement form](https://umich.flintbox.com/?embed=true#technologies/a8dd00a2-c057-4125-823b-adffac748490), selecting 60-day Evaluation Use License.
+1. Complete the [license agreement form](https://umich.flintbox.com/?embed=true#technologies/a8dd00a2-c057-4125-823b-adffac748490), selecting 60-day Evaluation Use License.
 2. Download MSFragger software using instructions received by email.
 3. Contact Alexey Nesvizhskii at nesvi at med.umich.edu to obtain the latest version of MSFragger.
 4. Purchase the commercial license through the Office of Tech Transfer if you would like to continue using MSFragger beyond the 60-day evaluation period.   
