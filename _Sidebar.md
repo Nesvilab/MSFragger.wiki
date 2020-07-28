@@ -1,6 +1,5 @@
   * [Overview](Home)
   * [Preparing MSFragger](Preparing-MSFragger)
-    * [Preparing Input Files](Preparing-Input-Files)
     * [Downloading MSFragger (Academic License)](Preparing-MSFragger)
     * [Obtaining MSFragger (Commercial License)](Preparing-MSFragger)
   * [Setting the Parameters](Setting-the-Parameters)
