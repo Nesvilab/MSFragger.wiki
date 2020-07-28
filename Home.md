@@ -14,6 +14,8 @@ In each case, you will need the latest MSFragger JAR file. Example parameter fil
 MSFragger is implemented in the cross-platform Java programming language, and is compatible with standard open file formats for mass spectrometry data (mzXML/mzML). The standalone JAR file and the ProteomeDiscoverer node now support reading Thermo RAW files directly. MSFragger writes output in either tabular or pepXML formats, making it fully compatible with downstream data analysis pipelines such as Trans-Proteomic Pipeline and [Philosopher](https://nesvilab.github.io/philosopher/).
 
 # Requirements
+## Input files
+MSFragger can search Thermo/Sciex .mzML (conversion tutorial [here](https://msfragger.nesvilab.org/tutorial_convert.html)), Thermo .raw, and Bruker timsTOF .d spectral file formats. For compatibility with complete analysis workflows, see the table on [this page](https://msfragger.nesvilab.org/tutorial_fragpipe.html).
 
 ## Hardware
 MSFragger requires substantial amounts of memory due to its in-memory fragment index. We recommend at least 8-16 GB, but complex closed searches and open searches will require more. Specifying additional variable modifications, or performing semi-tryptic, non-enzymatic, and phospho searches may require more.
