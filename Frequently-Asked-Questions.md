@@ -94,7 +94,7 @@ The summary tables will then have quantification separately for `1_1`...`1_3`, `
 
 *Q:* __Why can't I see the MSFragger-PD node after the installation?__
 
-*A:* Please check if you (1) have .Net 4.7 or above installed in your computer, (2) need to unblock the file before installation (click [here](https://scruffyduck.screenstepslive.com/s/help_docs/m/20268/l/892318-could-not-load-file-or-assembly-xxxx-or-one-of-its-dependencies-exception-from-hresult-0x80131515) for more details).<br><br>
+*A:* Please check that (1) you have .Net 4.7 or above installed in your computer, (2) the “MSFraggerPDv2x.dll” file is not blocked by your operating system. To unblock it, right click on the file and select ‘Properties’, then in the ‘Attributes’ section, select ‘Advanced’ and then click ‘Unblock’. Alternatively, you can run `unblock-file -path "C:\Program Files\Thermo\Proteome Discoverer 2.4\System\Release\MSFraggerPDv24.dll"` (make sure this path is correct) from Windows PowerShell as administrator.<br><br>
 
 *Q:* __I got an error trying to generate a spectral library with EasyPQP. What can I do?__
 
