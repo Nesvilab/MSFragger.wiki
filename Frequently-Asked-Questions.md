@@ -114,4 +114,9 @@ The summary tables will then have quantification separately for `1_1`...`1_3`, `
 4) You should now have `<FP-install>/tools/xxx.jar` file.
 5) Run FragPipe as you would normally, it should now be updated.
 
+
+*Q:* __What are *.pepindex files, and can I delete them?__
+
+*A:* A *.pepindex file contains built peptide index. It will be reused if the MSFragger version, fasta file, and search-space-related parameters (e.g., missed cleavages, peptide length range, peptide mass range, variable modifications, etc) are the same. You can delete them if you want.
+
 <br><br>
