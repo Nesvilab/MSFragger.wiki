@@ -45,7 +45,7 @@
 
 ### write_calibrated_mgf
 * Write calibrated spectra to MGF files (0 for no and 1 for yes).
-* Default: 1
+* Default: 0
 
 ### decoy_prefix
 * Prefix of the decoy protein entries. Used for parameter optimization only.
