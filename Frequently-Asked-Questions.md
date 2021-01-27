@@ -11,7 +11,7 @@
 
 *Q:* __Do I need to convert raw MS/MS files to mzML for MSFragger searches?__
 
-*A:* MSFragger/Philosopher can analyze Thermo .raw files, but mzML files are required for TMT/iTRAQ quantification (see this Thermo .raw -> .mzML conversion [tutorial](https://msfragger.nesvilab.org/tutorial_convert.html)). Searching and label-free quantification of Bruker timsTOF data can be done through FragPipe. Complete workflow compatibility information is shown below.
+*A:* MSFragger/Philosopher can analyze Thermo .raw files, but mzML files are required for TMT/iTRAQ quantification (see this [tutorial](https://msfragger.nesvilab.org/tutorial_convert.html) on converting Thermo .raw to .mzML). Searching and label-free quantification of Bruker timsTOF data can be done through FragPipe. Complete workflow compatibility by file format is shown below.
 
 |               | Thermo/Sciex .mzML | Thermo .raw | Bruker .d |
 | ------------- | ------------- | ------------- | ------------- |
@@ -31,18 +31,18 @@
 
 *Q:* __Can I use MSFragger results with Skyline?__
 
-*A:* MSFragger search results from both Thermo Orbitrap data and Bruker TIMS-TOF data can be used with Skyline.
-See [this](https://msfragger.nesvilab.org/tutorial_pasef_skyline.html) tutorial on importing validated TIMS-TOF PASEF results into Skyline. Similar steps can be followed to import MSFragger results from Thermo data, see the Skyline documentation for more information. <br><br>
+*A:* MSFragger search results from both Thermo Orbitrap data and Bruker timsTOF data can be used with Skyline.
+See [this](https://msfragger.nesvilab.org/tutorial_pasef_skyline.html) tutorial on importing validated timsTOF PASEF results into Skyline. Similar steps can be followed to import MSFragger results from Thermo data, see the Skyline documentation for more information. <br><br>
 
 
-*Q:* __I got a memory error when I tried to run MSFragger. What can I do?__
+*Q:* __I got a memory error running MSFragger. What can I do?__
 
 *A:* First make sure a 64-bit (x64) version of Java runtime environment is installed. (The latest version of JRE, which is 64-bit, can be downloaded [here](https://www.java.com/en/download/manual.jsp).) If you’re using MSFragger in the command line, make sure to specify the appropriate amount of memory given your hardware configuration (e.g. `-Xmx32G` to use 32 GB). The database splitting option (available in FragPipe) can be used to reduce the size of the in-memory fragment ion index that MSFragger generates. If you still run out of memory, you can reduce the size of the fragment ion index a few ways, 1) use only reviewed sequences in your fasta database, 2) decrease digest_max_length, 3) remove some variable modifications, 4) try a fully-enzymatic search.<br><br>
 
 
 *Q:* __What is the difference between "precursor_mass_lower/upper" and "precursor_true_tolerance"?__
 
-*A:* The `precursor_mass_lower/upper` parameters are the precursor mass boundaries used in search. For example, `precursor_mass_lower = -20, precursor_mass_upper = 20, precursor_mass_units = 1` would result in 20 ppm precursor mass tolerance. On the other hand, `precursor_mass_lower = -150, precursor_mass_upper = 500, precursor_mass_units = 0` would be an open search with [-150, +500] Da precursor mass window.
+*A:* The `precursor_mass_lower/upper` parameters are the precursor mass boundaries used in search. For example, `precursor_mass_lower = -20, precursor_mass_upper = 20, precursor_mass_units = 1` would result in 20 ppm precursor mass tolerance. The default open search precursor mass window is `precursor_mass_lower = -150, precursor_mass_upper = 500, precursor_mass_units = 0`, or [-150, +500] Da.
 
 The `precursor_true_tolerance` is used to break ties in open searches and is also used as `precursor_mass_lower/upper` in the first search (if applicable). For example, if `precursor_true_tolerance = 20, precursor_true_units = 1`, MSFragger would use `precursor_mass_lower = -20, precursor_mass_upper = 20, precursor_mass_units = 1` in the first search no matter what the `precursor_mass_lower/upper` values were.<br><br>
 
@@ -102,7 +102,7 @@ The summary tables will then have quantification separately for `1_1`...`1_3`, `
 
 `pip uninstall --yes easypqp`
 
-`pip install git+https://github.com/grosenberger/easypqp.git@master`
+`pip install git+https://github.com/grosenberger/easypqp.git@master`<br><br>
 
 
 *Q:* __I got an error when trying to update FragPipe. How can I update the tools manually?__
@@ -112,11 +112,16 @@ The summary tables will then have quantification separately for `1_1`...`1_3`, `
 2) Download zip files there, save it to the root folder of your FragPipe install.
 3) Unpack the zip (using extract here option of your archiver, so that it maintains the folder structure).
 4) You should now have `<FP-install>/tools/xxx.jar` file.
-5) Run FragPipe as you would normally, it should now be updated.
+5) Run FragPipe as you would normally, it should now be updated.<br><br>
+
+
+*Q:* __I got an error reading Thermo .raw files, what are my options?__
+
+*A:* If an error involving `ThermoGrpcServerProcess` happens, you may have a firewall or network setting that blocks Thermo raw file reading. If you cannot change the firewall/network settings, we recommend [converting .raw files to .mzML](https://msfragger.nesvilab.org/tutorial_convert.html).<br><br>
 
 
 *Q:* __What are *.pepindex files, and can I delete them?__
 
-*A:* A *.pepindex file contains built peptide index. It will be reused if the MSFragger version, fasta file, and search-space-related parameters (e.g., missed cleavages, peptide length range, peptide mass range, variable modifications, etc) are the same. You can delete them if you want.
+*A:* A *.pepindex file contains the built peptide index. It will be reused if the MSFragger version, fasta file, and search parameters (e.g., missed cleavages, peptide length range, peptide mass range, variable modifications, etc) are the same, slightly shortening runtime. You can delete them if you want.
 
 <br><br>
