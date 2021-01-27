@@ -120,6 +120,11 @@ The summary tables will then have quantification separately for `1_1`...`1_3`, `
 *A:* If an error involving `ThermoGrpcServerProcess` happens, you may have a firewall or network setting that blocks Thermo raw file reading. If you cannot change the firewall/network settings, we recommend [converting .raw files to .mzML](https://msfragger.nesvilab.org/tutorial_convert.html).<br><br>
 
 
+*Q:* __Can I use a custom enzyme with FragPipe?__
+
+*A:* Yes. On the MSFragger tab in FragPipe, first check that the enzyme is not listed in the 'Protein Digestion'>'Load rules' drop-down. To define a custom enzyme, enter the cleavage rules and set the ‘Enzyme name’ field to ‘nonspecific’. Select ‘ENZYMATIC’ from the ‘Cleavage’ drop-down menu.<br><br>
+
+
 *Q:* __What are *.pepindex files, and can I delete them?__
 
 *A:* A *.pepindex file contains the built peptide index. It will be reused if the MSFragger version, fasta file, and search parameters (e.g., missed cleavages, peptide length range, peptide mass range, variable modifications, etc) are the same, slightly shortening runtime. You can delete them if you want.
