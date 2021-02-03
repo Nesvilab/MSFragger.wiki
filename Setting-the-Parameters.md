@@ -233,7 +233,7 @@ variable_mod_02 = 42.0106 [^ 1
 ## Modeling And Output
 
 ### min_fragments_modelling
-* Minimum number of matched peaks in PSM for inclusion in statistical modeling.
+* Minimum number of matched peaks in PSM for inclusion in statistical modeling (expectation value estimation).
 * Default: 2
 
 ### min_matched_fragments
