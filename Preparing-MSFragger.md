@@ -1,13 +1,13 @@
 ## Downloading MSFragger (Academic License)
-MSFragger is freely available for academic research, non-commercial or educational purposes. It can be downloaded from [http://msfragger-upgrader.nesvilab.org/upgrader/](http://msfragger-upgrader.nesvilab.org/upgrader/).
+MSFragger is freely available for academic research, non-commercial or educational purposes. It can be downloaded directly from FragPipe GUI or from [http://msfragger-upgrader.nesvilab.org/upgrader/](http://msfragger-upgrader.nesvilab.org/upgrader/).
 
 ## Obtaining MSFragger (Commercial License)
-For any uses other than academic research, non-commercial or educational purposes, Commercial Use License is required. 
+For any uses other than academic research, non-commercial or educational purposes, Commercial Use License is required beyond the 60-day evaluation period. 
 
 1. Complete the [license agreement form](https://umich.flintbox.com/?embed=true#technologies/a8dd00a2-c057-4125-823b-adffac748490), selecting "60-day Evaluation Use License" option.
-2. Download MSFragger software using instructions received by email.
-3. Contact Alexey Nesvizhskii at nesvi at med.umich.edu to obtain the latest version of MSFragger.
-4. Purchase the commercial license through the Office of Tech Transfer if you would like to continue using MSFragger beyond the 60-day evaluation period.   
+2. Download MSFragger as described above. 
+
+Please contact Alexey Nesvizhskii at nesvi at med.umich.edu if you have any questions.
 
 
 **To read directly from Thermo (.raw) or Bruker (.d) spectral files, download the .zip version and unzip/decompress. Make sure the JAR (.jar extension) file is in the same directory as the 'ext' folder, which contains the libraries needed for reading raw files directly.**
