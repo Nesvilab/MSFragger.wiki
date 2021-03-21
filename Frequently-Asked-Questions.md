@@ -13,17 +13,11 @@
 
 *A:* MSFragger/Philosopher can analyze Thermo .raw files, but mzML files are required for TMT/iTRAQ quantification (see this [tutorial](https://msfragger.nesvilab.org/tutorial_convert.html) on converting Thermo .raw to .mzML). Searching and label-free quantification of Bruker timsTOF data can be done through FragPipe. Complete workflow compatibility by file format is shown below.
 
-|               | Thermo/Sciex .mzML | Thermo .raw | Bruker .d |
-| ------------- | ------------- | ------------- | ------------- |
-| MSFragger search           |  &#10004;  |  &#10004;  |  &#10004;   |
-| Label-free quantification  |  &#10004;  |  &#10004;  |  &#10004;   |
-| TMT/iTRAQ quantification   |  &#10004;  |            |             |
-| Crystal-C                  |  &#10004;  |  &#10004;  |             |
-| PTMShepherd                |  &#10004;  |  &#10004;  |  &#10004;   |
-| Spectral library generation|  &#10004;  |            |  &#10004;   |
+
+<img src="https://github.com/Nesvilab/MSFragger/blob/08a8df549f1ed98d0671303aa789a045a9290f65/images/workflow_support.png" width="600"> 
 
 <br>
-
+<br>
 *Q:* __How can I analyze TMT-labeled data with MSFragger/Philosopher/FragPipe?__
 
 *A:* We currently support TMT 6, 10, 11, and 16-plex, and iTRAQ 4 and 8-plex quantification from the mzML file format. Workflows for each are available in [FragPipe](http://fragpipe.nesvilab.org/). For command line use, see this [Philosopher tutorial](https://github.com/Nesvilab/philosopher/wiki/TMT-Analysis) for a step-by-step example of TMT searching and quantification. The high-throughput Philosopher [pipeline](https://github.com/Nesvilab/philosopher/wiki/Pipeline-mode-for-TMT-analysis) function can also be used for large-scale isobaric labeling experiments.<br><br>
