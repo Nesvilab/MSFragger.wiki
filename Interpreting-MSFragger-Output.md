@@ -2,6 +2,8 @@ By default, MSFragger generates a pepXML file (`<run name>.pepXML`) for every sp
 
 The pepXML outputs can be used for downstream processing (e.g. FDR control, protein inference) using PeptideProphet in TPP directly. For viewing of results or conversion to other peptide identification result formats for use in other pipelines or tools that do not support pepXML, we recommend first converting to the mzIdentML format using the tool idconvert as part of the ProteoWizard package.
 
+**Please note**: The pepXML files produced by MSFragger may have additional attributes (e.g., `uncalibrated_precursor_neutral_mass` and `ion_mobility`) not in the original [schema](http://sashimi.sourceforge.net/schema_revision/pepXML/pepXML_v118.xsd). According to our tests, both [PeptideProphet](http://peptideprophet.sourceforge.net/) and [Philosopher](https://philosopher.nesvilab.org/) can process those additional attributes.
+
 **The output fields of the TSV file (if enabled) produced by MSFragger are listed below:**
 
 `scannum`  scan number of the MS/MS spectrum within the spectral file
