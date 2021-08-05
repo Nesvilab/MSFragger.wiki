@@ -15,7 +15,7 @@ MSFragger is implemented in the cross-platform Java programming language, and is
 
 # Requirements
 ## Input files
-MSFragger can search Thermo/Sciex .mzML (conversion tutorial [here](https://msfragger.nesvilab.org/tutorial_convert.html)), Thermo .raw, and Bruker timsTOF .d spectral file formats. For compatibility with complete analysis workflows, see the table on [this page](https://msfragger.nesvilab.org/tutorial_fragpipe.html).
+MSFragger can search Thermo/Sciex .mzML (conversion tutorial [here](https://msfragger.nesvilab.org/tutorial_convert.html)), Thermo .raw, and Bruker timsTOF .d spectral file formats. For compatibility with complete analysis workflows, see the table on [this page](https://fragpipe.nesvilab.org/docs/tutorial_fragpipe.html).
 
 ## Hardware
 MSFragger requires substantial amounts of memory due to its in-memory fragment index. We recommend at least 8-16 GB, but complex closed searches and open searches will require more. Specifying additional variable modifications, or performing semi-tryptic, non-enzymatic, and phospho searches may require more.
