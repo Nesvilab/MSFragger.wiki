@@ -14,7 +14,7 @@
 *A:* MSFragger/Philosopher can analyze Thermo .raw files, but mzML files are required for TMT/iTRAQ quantification (see this [tutorial](https://msfragger.nesvilab.org/tutorial_convert.html) on converting Thermo .raw to .mzML). Searching and label-free quantification of Bruker timsTOF data can be done through FragPipe. Complete workflow compatibility by file format is shown below.
 
 
-<img src="https://github.com/Nesvilab/MSFragger/blob/08a8df549f1ed98d0671303aa789a045a9290f65/images/workflow_support.png" width="600"> 
+<img src="https://raw.githubusercontent.com/Nesvilab/FragPipe/gh-pages/images/workflow_support.png" width="600"> 
 
 <br>
 <br>
