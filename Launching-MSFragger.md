@@ -25,7 +25,7 @@ Detailed command line options can be displayed with:
 
 **Linux users:**
 
-A [FragPipe](https://fragpipe.nesvilab.org/)-equivalent shell script can be found [here](https://msfragger.nesvilab.org/tutorial_linux.html).
+A [FragPipe](https://fragpipe.nesvilab.org/)-equivalent shell script can be found [here](https://fragpipe.nesvilab.org/docs/tutorial_linux.html).
 
 
 ### Performance notes
