@@ -6,18 +6,19 @@
 
 *Q:* __Does MSFragger require decoys in the FASTA sequence database?__
 
-*A:* Yes, but if you are using MSFragger inside [PD-Nodes](https://github.com/Nesvilab/PD-Nodes), please do NOT include decoys. Philosopher/FragPipe can download and format a custom database for you (including the addition of reversed/decoy sequences). See [this page](https://github.com/Nesvilab/philosopher/wiki/Database) for more information about using Philosopher to prepare sequence databases. <br><br>
+*A:* Yes, except if you are using MSFragger inside the [PD-Node](https://www.nesvilab.org/PD-Nodes/), please do NOT include decoys. Philosopher/FragPipe can download and format a custom database for you (including the addition of reversed/decoy sequences). See [this page](https://github.com/Nesvilab/philosopher/wiki/Database) for more information about using Philosopher to prepare sequence databases. <br><br>
 
 
 *Q:* __Do I need to convert raw MS/MS files to mzML for MSFragger searches?__
 
-*A:* MSFragger/Philosopher can analyze Thermo .raw files, but mzML files are required for TMT/iTRAQ quantification (see this [tutorial](https://msfragger.nesvilab.org/tutorial_convert.html) on converting Thermo .raw to .mzML). Searching and label-free quantification of Bruker timsTOF data can be done through FragPipe. Complete workflow compatibility by file format is shown below.
+*A:* MSFragger/Philosopher can analyze Thermo .raw files, but mzML files are required for TMT/iTRAQ quantification (see this [tutorial](https://fragpipe.nesvilab.org/docs/tutorial_convert.html) on converting Thermo .raw to .mzML). Searching and label-free quantification of Bruker timsTOF data can be done through FragPipe. Complete workflow compatibility by file format is shown below.
 
 
 <img src="https://raw.githubusercontent.com/Nesvilab/FragPipe/gh-pages/images/workflow_support.png" width="600"> 
 
 <br>
 <br>
+
 *Q:* __How can I analyze TMT-labeled data with MSFragger/Philosopher/FragPipe?__
 
 *A:* We currently support TMT 6, 10, 11, and 16-plex, and iTRAQ 4 and 8-plex quantification from the mzML file format. Workflows for each are available in [FragPipe](http://fragpipe.nesvilab.org/). For command line use, see this [Philosopher tutorial](https://github.com/Nesvilab/philosopher/wiki/TMT-Analysis) for a step-by-step example of TMT searching and quantification. The high-throughput Philosopher [pipeline](https://github.com/Nesvilab/philosopher/wiki/Pipeline-mode-for-TMT-analysis) function can also be used for large-scale isobaric labeling experiments.<br><br>
@@ -26,7 +27,7 @@
 *Q:* __Can I use MSFragger results with Skyline?__
 
 *A:* MSFragger search results from both Thermo Orbitrap data and Bruker timsTOF data can be used with Skyline.
-See [this](https://msfragger.nesvilab.org/tutorial_pasef_skyline.html) tutorial on importing validated timsTOF PASEF results into Skyline. Similar steps can be followed to import MSFragger results from Thermo data, see the Skyline documentation for more information. <br><br>
+See [this](https://fragpipe.nesvilab.org/docs/tutorial_skyline.html) tutorial on importing validated timsTOF PASEF results into Skyline. Similar steps can be followed to import MSFragger results from Thermo data, see the Skyline documentation for more information. <br><br>
 
 
 *Q:* __I got a memory error running MSFragger. What can I do?__
@@ -43,12 +44,12 @@ The `precursor_true_tolerance` is used to break ties in open searches and is als
 
 *Q:* __Can low resolution (e.g. ion trap) MS/MS data be used in MSFragger?__
 
-*A:* Low resolution MS/MS spectra are suitable for closed searches, but we recommend open searches only be performed on high mass accuracy MS/MS spectra (e.g acquired in an Orbitrap or high-res TOF).<br><br>
+*A:* Low resolution MS/MS spectra are suitable for closed searches, but we recommend open searches only be performed on high mass accuracy MS/MS spectra (e.g., acquired in an Orbitrap or high-res TOF).<br><br>
 
 
 *Q:* __How should experiments with multiple fractions or experimental groups be handled in FragPipe?__
 
-*A:* See [this section](https://msfragger.nesvilab.org/tutorial_fragpipe.html#multi-experiment-report) of the FragPipe tutorial.
+*A:* See [this section](https://fragpipe.nesvilab.org/docs/tutorial_fragpipe.html#multi-experiment-report) of the FragPipe tutorial.
 
 <!---
 Select 'Multi-Experiment Report' in the 'Report' tab of FragPipe, and assign labels to each experimental condition in the 'Select LC/MS Files' tab, e.g.:
@@ -111,7 +112,7 @@ The summary tables will then have quantification separately for `1_1`...`1_3`, `
 
 *Q:* __I got an error reading Thermo .raw files, what are my options?__
 
-*A:* If an error involving `ThermoGrpcServerProcess` happens, you may have a firewall or network setting that blocks Thermo raw file reading. If you cannot change the firewall/network settings, we recommend [converting .raw files to .mzML](https://msfragger.nesvilab.org/tutorial_convert.html).<br><br>
+*A:* If an error involving `ThermoGrpcServerProcess` happens, you may have a firewall or network setting that blocks Thermo raw file reading. If you cannot change the firewall/network settings, we recommend [converting .raw files to .mzML](https://fragpipe.nesvilab.org/docs/tutorial_convert.html).<br><br>
 
 
 *Q:* __Can I use a custom enzyme with FragPipe?__
@@ -121,6 +122,6 @@ The summary tables will then have quantification separately for `1_1`...`1_3`, `
 
 *Q:* __What are *.pepindex files, and can I delete them?__
 
-*A:* A *.pepindex file contains the built peptide index. It will be reused if the MSFragger version, fasta file, and search parameters (e.g., missed cleavages, peptide length range, peptide mass range, variable modifications, etc) are the same, slightly shortening runtime. You can delete them if you want.
+*A:* A *.pepindex file contains the built peptide index. It will be reused if the MSFragger version, FASTA file, and search parameters (e.g., missed cleavages, peptide length range, peptide mass range, variable modifications, etc) are the same, slightly shortening runtime. You can delete them if you want.
 
 <br><br>
