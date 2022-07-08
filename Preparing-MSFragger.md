@@ -12,5 +12,5 @@ Please contact Alexey Nesvizhskii at nesvi at med.umich.edu if you have any ques
 
 **To read directly from Thermo (.raw) or Bruker (.d) spectral files, download the .zip version and unzip/decompress. Make sure the JAR (.jar extension) file is in the same directory as the 'ext' folder, which contains the libraries needed for reading raw files directly.**
 
-**Please make sure Oracle Java 11 Runtime Environment is [installed](https://www.java.com/en/download/manual.jsp).
+**Please make sure Adoptium Java 11 Runtime Environment is [installed](https://adoptium.net/temurin/releases/).
 
