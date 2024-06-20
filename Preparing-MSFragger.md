@@ -4,7 +4,7 @@ MSFragger is freely available for academic research, non-commercial or education
 ## Obtaining MSFragger (Commercial License)
 For any uses other than academic research, non-commercial or educational purposes, Commercial Use License is required beyond the 60-day evaluation period. 
 
-1. Complete the [license agreement form](https://available-inventions.umich.edu/make-order/msfragger-ultrafast-and-comprehensive-identification-of-peptides-from-tandem-mass-spectra/859) to obtain the license.
+1. Complete the [license agreement form](https://available-inventions.umich.edu/make-order/msfragger-ultrafast-and-comprehensive-identification-of-peptides-from-tandem-mass-spectra/859) to obtain 60-day evaluation license.
 2. Download MSFragger as described above. 
 
 For the commercial licensing details (e.g. pricing), please contact Drew Bennett ([andbenne@umich.edu](mailto:andbenne@umich.edu)). Please contact Alexey Nesvizhskii at nesvi at med.umich.edu if you have any other questions.
