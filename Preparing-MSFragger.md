@@ -12,5 +12,5 @@ For the commercial licensing details (e.g. pricing), please contact Drew Bennett
 
 **To read directly from Thermo (.raw) or Bruker (.d) spectral files, download the .zip version and unzip/decompress. Make sure the JAR (.jar extension) file is in the same directory as the 'ext' folder, which contains the libraries needed for reading raw files directly.**
 
-**Please make sure Adoptium Java 17 Runtime Environment is [installed](https://adoptium.net/temurin/releases/?version=17).
+**Please make sure Adoptium Java 17 Runtime Environment is [installed](https://adoptium.net/temurin/releases/?version=17).**
 
