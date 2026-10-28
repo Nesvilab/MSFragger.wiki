@@ -30,4 +30,4 @@ MSFragger has been tested on Mac OS X, Windows 7, and a number of Linux distribu
 
 ### Java requirements
 
-MSFragger is written using Java 1.8 and requires the Java 8 Runtime Environment. We recommend the Oracle Java 8 Runtime Environment (download and installation instructions are available at www.java.com).
+MSFragger requires Java 17 or later. We recommend the Adoptium Java 17 Runtime Environment (download and installation instructions are available [here](https://adoptium.net/temurin/releases/?version=17)).
