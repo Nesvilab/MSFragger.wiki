@@ -112,7 +112,7 @@ The summary tables will then have quantification separately for `1_1`...`1_3`, `
 
 *Q:* __I got an error reading Thermo .raw files, what are my options?__
 
-*A:* If an error involving `ThermoGrpcServerProcess` happens, you may have a firewall or network setting that blocks Thermo raw file reading. If you cannot change the firewall/network settings, we recommend [converting .raw files to .mzML](https://fragpipe.nesvilab.org/docs/tutorial_convert.html).<br><br>
+*A:* Make sure the `ext` folder from the .zip release of MSFragger is in the same directory as the MSFragger JAR file. Thermo .raw files are read by a native program in the `ext/thermo` folder (`BatmassIoThermoServer.exe` in Windows and `BatmassIoThermoServer` in Linux). MSFragger communicates with this program through its standard input and output, not through network sockets, so firewall and network settings do not affect it, and Mono is not needed. In Linux, `BatmassIoThermoServer` needs to be executable. MSFragger sets the permission if it is missing; if it cannot, run `chmod +x ext/thermo/BatmassIoThermoServer`. Older MSFragger versions read .raw files through a local network connection (and required Mono in Linux), so an error involving `ThermoGrpcServerProcess` may be caused by a firewall or network setting that blocks it. In that case, please upgrade MSFragger or change the firewall/network settings. If none of these work, we recommend [converting .raw files to .mzML](https://fragpipe.nesvilab.org/docs/tutorial_convert.html).<br><br>
 
 
 *Q:* __Can I use a custom enzyme with FragPipe?__
