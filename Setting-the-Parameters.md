@@ -84,6 +84,12 @@
 * Ignores precursor charge and uses charge state specified in precursor_charge range (0 or 1).
 * Default: 0
 
+### precursor_mz_range
+* Observed precursor m/z range to search (specified as a space separated range). The m/z is the one the spectrum was acquired at, so a peptide with a mass offset or delta mass is held to the m/z it was observed at.
+* With data_type 0 (DDA), spectra whose precursor m/z is outside the range are not searched. With data_type 1, 2 or 3 (DIA, DDA+), isolation windows are narrowed to the range, and a window outside it is not searched.
+* The low end must be below the high end. When the parameter is absent, the default is used.
+* Default: 300.0 1800.0
+
 ### max_fragment_charge
 * Maximum charge state for theoretical fragments to match (1-4).
 * Default: 2
@@ -113,15 +119,12 @@
 
 ### digest_min_length
 * Minimum length of peptides to be generated during _in silico_ digestion.
+* Must be at least 1 and at most digest_max_length. Peptides are limited by length only: MSFragger no longer has digest_mass_range, and a params file that still sets it gets a warning and is searched without it.
 * Default: 7
 
 ### digest_max_length
 * Maximum length of peptides to be generated during _in silico_ digestion.
 * Default: 50
-
-### digest_mass_range
-* Mass range of peptides to be generated during _in silico_ digestion in Daltons (specified as a space separated range).
-* Default: 500.0 5000.0
 
 
 ## Variable Modifications
