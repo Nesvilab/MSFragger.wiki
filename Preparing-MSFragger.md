@@ -2,12 +2,7 @@
 MSFragger is freely available for academic research, non-commercial or educational purposes. It can be downloaded directly from FragPipe GUI or from [https://fragpipe.info/msfragger/](https://fragpipe.info/msfragger/).
 
 ## Obtaining MSFragger (Commercial License)
-For any uses other than academic research, non-commercial or educational purposes, Commercial Use License is required beyond the 60-day evaluation period. 
-
-1. Complete the [license agreement form](https://available-inventions.umich.edu/make-order/msfragger-ultrafast-and-comprehensive-identification-of-peptides-from-tandem-mass-spectra/859) to obtain 60-day evaluation license.
-2. Download MSFragger as described above. 
-
-For the commercial licensing details (e.g. pricing), please contact Drew Bennett ([andbenne@umich.edu](mailto:andbenne@umich.edu)). Please contact Alexey Nesvizhskii at nesvi at med.umich.edu if you have any other questions.
+For any uses other than academic research, non-commercial or educational purposes, a commercial license is required. It can be obtained by visiting [Fragmatics](https://www.fragmatics.com) or emailing at info@fragmatics.com. Please contact Alexey Nesvizhskii at nesvi at med.umich.edu if you have any other questions.
 
 
 **To read directly from Thermo (.raw) or Bruker (.d) spectral files, download the .zip version and unzip/decompress. Make sure the JAR (.jar extension) file is in the same directory as the 'ext' folder, which contains the libraries needed for reading raw files directly.**

@@ -14,14 +14,13 @@
 *A:* MSFragger/Philosopher can analyze Thermo .raw files, but mzML files are required for TMT/iTRAQ quantification (see this [tutorial](https://fragpipe.nesvilab.org/docs/tutorial_convert.html) on converting Thermo .raw to .mzML). Searching and label-free quantification of Bruker timsTOF data can be done through FragPipe. Complete workflow compatibility by file format is shown below.
 
 
-<img src="https://raw.githubusercontent.com/Nesvilab/FragPipe/gh-pages/images/workflow_support.png" width="600"> 
 
 <br>
 <br>
 
 *Q:* __How can I analyze TMT-labeled data with MSFragger/Philosopher/FragPipe?__
 
-*A:* We currently support TMT 6, 10, 11, and 16-plex, and iTRAQ 4 and 8-plex quantification from the mzML file format. Workflows for each are available in [FragPipe](http://fragpipe.nesvilab.org/). For command line use, see this [Philosopher tutorial](https://github.com/Nesvilab/philosopher/wiki/TMT-Analysis) for a step-by-step example of TMT searching and quantification. The high-throughput Philosopher [pipeline](https://github.com/Nesvilab/philosopher/wiki/Pipeline-mode-for-TMT-analysis) function can also be used for large-scale isobaric labeling experiments.<br><br>
+*A:* We currently support TMT 6, 10, 11, and 16-plex, and iTRAQ 4 and 8-plex quantification from the mzML file format. Workflows for each are available in [FragPipe](https://fragpipe.nesvilab.org/). For command line use, see this [Philosopher tutorial](https://fragpipe.nesvilab.org/docs/tutorial_tmt.html) for a step-by-step example of TMT searching and quantification. The high-throughput Philosopher [pipeline](https://github.com/Nesvilab/philosopher/wiki/Pipeline-mode-for-TMT-analysis) function can also be used for large-scale isobaric labeling experiments.<br><br>
 
 
 *Q:* __Can I use MSFragger results with Skyline?__
@@ -98,16 +97,6 @@ The summary tables will then have quantification separately for `1_1`...`1_3`, `
 `pip uninstall --yes easypqp`
 
 `pip install git+https://github.com/grosenberger/easypqp.git@master`<br><br>
-
-
-*Q:* __I got an error when trying to update FragPipe. How can I update the tools manually?__
-
-*A:* If GitHub cannot be reached by FragPipe (due to a firewall or some other restriction), you can install the update manually by following these steps:
-1)  Go to: [https://github.com/Nesvilab/FragPipe/tree/updates/MSFragger-GUI/updates](https://github.com/Nesvilab/FragPipe/tree/updates/MSFragger-GUI/updates).
-2) Download zip files there, save it to the root folder of your FragPipe install.
-3) Unpack the zip (using extract here option of your archiver, so that it maintains the folder structure).
-4) You should now have `<FP-install>/tools/xxx.jar` file.
-5) Run FragPipe as you would normally, it should now be updated.<br><br>
 
 
 *Q:* __I got an error reading Thermo .raw files, what are my options?__

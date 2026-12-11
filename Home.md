@@ -7,7 +7,7 @@ MSFragger can be used three different ways:
 
 1. With [FragPipe](https://fragpipe.nesvilab.org)
 2. Through [ProteomeDiscoverer](https://www.nesvilab.org/PD-Nodes/)
-3. As a standalone Java executable (JAR) file in the command line, or through [philosopher](https://github.com/Nesvilab/philosopher/wiki/Processing-Filtering-and-Analyzing-Open-Search-Results-Using-Philosopher).
+3. As a standalone Java executable (JAR) file in the command line, or through [philosopher](https://fragpipe.nesvilab.org/docs/tutorial_open.html).
 
 In each case, you will need the latest MSFragger JAR file. Example parameter files (for closed, open, and non-specific searches) can be found [here](https://github.com/Nesvilab/MSFragger/tree/master/parameter_files).
 
