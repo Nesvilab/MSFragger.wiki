@@ -1,5 +1,5 @@
 ## Downloading MSFragger (Academic License)
-MSFragger is freely available for academic research, non-commercial or educational purposes. It can be downloaded directly from FragPipe GUI or from [http://msfragger-upgrader.nesvilab.org/upgrader/](http://msfragger-upgrader.nesvilab.org/upgrader/).
+MSFragger is freely available for academic research, non-commercial or educational purposes. It can be downloaded directly from FragPipe GUI or from [https://fragpipe.info/msfragger/](https://fragpipe.info/msfragger/).
 
 ## Obtaining MSFragger (Commercial License)
 For any uses other than academic research, non-commercial or educational purposes, Commercial Use License is required beyond the 60-day evaluation period. 
